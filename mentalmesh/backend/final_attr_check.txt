@@ -1,0 +1,9 @@
+Total attributes: 7
+
+- key=user_id, type=string, status=available, array=False
+- key=text, type=string, status=available, array=False
+- key=emotion, type=string, status=available, array=False
+- key=sentiment_score, type=double, status=available, array=False
+- key=intensity, type=double, status=available, array=False
+- key=triggers, type=string, status=available, array=True
+- key=timestamp, type=string, status=available, array=False

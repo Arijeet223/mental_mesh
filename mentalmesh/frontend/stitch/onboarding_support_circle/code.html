@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#6e30e8",
+                        "background-light": "#f6f6f8",
+                        "background-dark": "#161121",
+                    },
+                    fontFamily: {
+                        "display": ["Plus Jakarta Sans"]
+                    },
+                    borderRadius: {"DEFAULT": "0.5rem", "lg": "1rem", "xl": "1.5rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<title>MentalMesh - Support Circle</title>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100">
+<div class="relative flex h-screen w-full flex-col bg-background-light dark:bg-background-dark overflow-x-hidden">
+<!-- Top Navigation -->
+<div class="flex items-center p-4 pb-2 justify-between">
+<div class="text-slate-900 dark:text-slate-100 flex size-12 shrink-0 items-center justify-start">
+<span class="material-symbols-outlined cursor-pointer">arrow_back</span>
+</div>
+<h2 class="text-slate-900 dark:text-slate-100 text-lg font-bold leading-tight flex-1 text-center pr-12">MentalMesh</h2>
+</div>
+<!-- Progress Indicator -->
+<div class="flex flex-col gap-3 p-4">
+<div class="flex gap-6 justify-between items-center">
+<p class="text-slate-900 dark:text-slate-100 text-base font-medium leading-normal">Profile Setup</p>
+<p class="text-slate-600 dark:text-slate-400 text-sm font-normal leading-normal">Step 3 of 4</p>
+</div>
+<div class="rounded-full bg-primary/20">
+<div class="h-2 rounded-full bg-primary" style="width: 75%;"></div>
+</div>
+</div>
+<!-- Main Content -->
+<div class="flex-1 flex flex-col px-4 pt-4 overflow-y-auto">
+<h2 class="text-slate-900 dark:text-slate-100 text-[28px] font-bold leading-tight text-center pb-2">Build Your Support Circle</h2>
+<p class="text-slate-600 dark:text-slate-400 text-base font-normal leading-normal pb-6 text-center max-w-xs mx-auto">
+                Invite 3-5 trusted people to receive your 'Mood Ripple' signals when you need a lift.
+            </p>
+<!-- Illustration Container -->
+<div class="flex w-full @container py-4">
+<div class="w-full aspect-video rounded-xl bg-primary/5 flex items-center justify-center relative overflow-hidden" data-alt="Illustration showing a circle of connected minimalist figures" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuD8gLcDwF_8hi_J2ymk03wzAvAlSQL_ch6p0J15eWqzTvX4Gz3qMitXuo449qr6eMk8QsI72Aknjya8joPv6KNHELv5rqS4NLP4_OcWViSVUhHId93SWriV62AlWw3nUhJKbSS4Fx3DC4Ro4NASfYbMOsUUzWmuhHjfZSfoedHY6eOpH4L8r-MOBpcKNMzHvmr2cyG0q0N_gRqvbS-TCgo-xWVdfo03091lr0xntnJi1y7MT29JHogfzCNDrJHnapLmvLEbQoxlDFY"); background-size: cover;'>
+<div class="absolute inset-0 bg-gradient-to-t from-background-light/80 dark:from-background-dark/80 to-transparent"></div>
+</div>
+</div>
+<!-- Input Section -->
+<div class="space-y-4 mt-6">
+<div class="space-y-1.5">
+<label class="text-sm font-semibold text-slate-700 dark:text-slate-300 ml-1">Full Name</label>
+<input class="w-full h-12 px-4 rounded-lg bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-all" placeholder="e.g. Sarah Jenkins" type="text"/>
+</div>
+<div class="space-y-1.5">
+<label class="text-sm font-semibold text-slate-700 dark:text-slate-300 ml-1">Phone Number</label>
+<input class="w-full h-12 px-4 rounded-lg bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-all" placeholder="+1 (555) 000-0000" type="tel"/>
+</div>
+<button class="w-full flex items-center justify-center gap-2 h-14 bg-primary text-white font-bold rounded-xl shadow-lg shadow-primary/20 active:scale-[0.98] transition-transform">
+<span class="material-symbols-outlined">person_add</span>
+<span>Add to Circle</span>
+</button>
+</div>
+<!-- List of added people (Preview) -->
+<div class="mt-8 space-y-3">
+<p class="text-xs font-bold uppercase tracking-wider text-slate-500 dark:text-slate-500 ml-1">Your Circle (2/5)</p>
+<div class="flex items-center gap-3 p-3 bg-white dark:bg-slate-800 rounded-lg border border-slate-100 dark:border-slate-700">
+<div class="size-10 rounded-full bg-primary/10 flex items-center justify-center text-primary font-bold">MK</div>
+<div class="flex-1">
+<p class="text-sm font-semibold">Mom</p>
+<p class="text-xs text-slate-500">+1 (555) 123-4567</p>
+</div>
+<span class="material-symbols-outlined text-slate-400 text-xl">close</span>
+</div>
+<div class="flex items-center gap-3 p-3 bg-white dark:bg-slate-800 rounded-lg border border-slate-100 dark:border-slate-700">
+<div class="size-10 rounded-full bg-primary/10 flex items-center justify-center text-primary font-bold">DT</div>
+<div class="flex-1">
+<p class="text-sm font-semibold">David Thompson</p>
+<p class="text-xs text-slate-500">+1 (555) 987-6543</p>
+</div>
+<span class="material-symbols-outlined text-slate-400 text-xl">close</span>
+</div>
+</div>
+</div>
+<!-- Sticky Footer -->
+<div class="p-4 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-md">
+<button class="w-full h-12 text-slate-600 dark:text-slate-400 font-semibold hover:text-primary transition-colors">
+                Skip for now
+            </button>
+</div>
+</div>
+</body></html>

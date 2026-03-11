@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>MentalMesh - Home Dashboard</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#3617cf",
+                        "background-light": "#fdfbf7", /* Light beige theme */
+                        "background-dark": "#141121",
+                        "accent-beige": "#f5f0e5",
+                    },
+                    fontFamily: {
+                        "display": ["Plus Jakarta Sans"]
+                    },
+                    borderRadius: {"DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        body { font-family: 'Plus Jakarta Sans', sans-serif; }
+        .mesh-gradient {
+            background: radial-gradient(circle at center, rgba(54, 23, 207, 0.1) 0%, rgba(253, 251, 247, 0) 70%);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 min-h-screen flex flex-col">
+<!-- Header -->
+<header class="flex items-center justify-between px-6 pt-6 pb-2">
+<div class="flex items-center gap-2">
+<div class="text-primary flex items-center justify-center">
+<span class="material-symbols-outlined text-3xl">psychology</span>
+</div>
+<h1 class="text-xl font-bold tracking-tight">MentalMesh</h1>
+</div>
+<button class="w-10 h-10 flex items-center justify-center rounded-full bg-white dark:bg-slate-800 shadow-sm border border-accent-beige">
+<span class="material-symbols-outlined text-slate-600 dark:text-slate-300">notifications</span>
+</button>
+</header>
+<main class="flex-1 px-6 overflow-y-auto pb-24">
+<!-- Mesh Score Section -->
+<section class="flex flex-col items-center py-8 relative">
+<div class="mesh-gradient absolute inset-0 -z-10"></div>
+<div class="relative flex items-center justify-center w-48 h-48">
+<!-- Circular Progress SVG -->
+<svg class="w-full h-full transform -rotate-90">
+<circle class="text-accent-beige dark:text-slate-800" cx="96" cy="96" fill="transparent" r="88" stroke="currentColor" stroke-width="8"></circle>
+<circle class="text-primary" cx="96" cy="96" fill="transparent" r="88" stroke="currentColor" stroke-dasharray="552.92" stroke-dashoffset="99.52" stroke-linecap="round" stroke-width="12"></circle>
+</svg>
+<div class="absolute inset-0 flex flex-col items-center justify-center">
+<span class="text-5xl font-extrabold text-slate-900 dark:text-white">82</span>
+<span class="text-xs font-semibold text-slate-500 uppercase tracking-widest mt-1">Mesh Score</span>
+</div>
+</div>
+<p class="mt-6 text-center text-slate-600 dark:text-slate-400 font-medium max-w-[240px]">
+                Your mental harmony is <span class="text-primary font-bold">strong</span> today
+            </p>
+</section>
+<!-- Mood Check-in -->
+<section class="mb-8">
+<h3 class="text-sm font-bold text-slate-400 uppercase tracking-wider mb-4">How are you feeling?</h3>
+<div class="flex justify-between items-center gap-2">
+<button class="flex flex-col items-center gap-2 flex-1 p-3 rounded-2xl bg-white dark:bg-slate-800 shadow-sm border border-accent-beige">
+<span class="material-symbols-outlined text-yellow-500 text-3xl">sentiment_very_satisfied</span>
+<span class="text-xs font-medium">Great</span>
+</button>
+<button class="flex flex-col items-center gap-2 flex-1 p-3 rounded-2xl bg-white dark:bg-slate-800 shadow-sm border border-accent-beige">
+<span class="material-symbols-outlined text-green-500 text-3xl">sentiment_satisfied</span>
+<span class="text-xs font-medium">Good</span>
+</button>
+<button class="flex flex-col items-center gap-2 flex-1 p-3 rounded-2xl bg-white dark:bg-slate-800 shadow-sm border border-accent-beige">
+<span class="material-symbols-outlined text-blue-400 text-3xl">sentiment_neutral</span>
+<span class="text-xs font-medium">Okay</span>
+</button>
+<button class="flex flex-col items-center gap-2 flex-1 p-3 rounded-2xl bg-white dark:bg-slate-800 shadow-sm border border-accent-beige">
+<span class="material-symbols-outlined text-orange-400 text-3xl">sentiment_dissatisfied</span>
+<span class="text-xs font-medium">Low</span>
+</button>
+</div>
+</section>
+<!-- Insight Card from Mira -->
+<section class="mb-8 @container">
+<div class="bg-primary text-white rounded-xl p-5 shadow-lg relative overflow-hidden">
+<div class="relative z-10">
+<div class="flex items-center gap-2 mb-3">
+<span class="material-symbols-outlined text-primary bg-white rounded-full p-1 text-sm">auto_awesome</span>
+<span class="text-sm font-bold opacity-90 uppercase tracking-wide">Daily Insight from Mira</span>
+</div>
+<p class="text-lg font-medium leading-snug mb-4">Taking small breaks today will help maintain your focus and reduce cognitive load.</p>
+<button class="bg-white/20 hover:bg-white/30 transition-colors rounded-full px-4 py-2 text-sm font-bold">
+                        Read More
+                    </button>
+</div>
+<!-- Decorative pattern -->
+<div class="absolute top-0 right-0 w-32 h-32 bg-white/10 rounded-full -mr-16 -mt-16"></div>
+</div>
+</section>
+<!-- Action Cards Grid -->
+<div class="grid grid-cols-2 gap-4 mb-8">
+<div class="bg-white dark:bg-slate-800 p-4 rounded-xl shadow-sm border border-accent-beige flex flex-col gap-3">
+<div class="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">edit_note</span>
+</div>
+<div>
+<h4 class="font-bold text-slate-900 dark:text-white">Journal</h4>
+<p class="text-xs text-slate-500">2 entries this week</p>
+</div>
+</div>
+<div class="bg-white dark:bg-slate-800 p-4 rounded-xl shadow-sm border border-accent-beige flex flex-col gap-3">
+<div class="w-10 h-10 rounded-full bg-green-100 flex items-center justify-center text-green-600">
+<span class="material-symbols-outlined">spa</span>
+</div>
+<div>
+<h4 class="font-bold text-slate-900 dark:text-white">Coping</h4>
+<p class="text-xs text-slate-500">Quick exercises</p>
+</div>
+</div>
+</div>
+<!-- Mesh Graph Preview -->
+<section class="mb-4">
+<div class="flex justify-between items-center mb-4">
+<h3 class="text-sm font-bold text-slate-400 uppercase tracking-wider">Mesh Trend</h3>
+<span class="text-xs font-bold text-primary">View Graph</span>
+</div>
+<div class="bg-white dark:bg-slate-800 p-6 rounded-xl shadow-sm border border-accent-beige h-40 flex items-end justify-between gap-2">
+<div class="w-full bg-primary/20 rounded-t-full" style="height: 40%;"></div>
+<div class="w-full bg-primary/20 rounded-t-full" style="height: 60%;"></div>
+<div class="w-full bg-primary/20 rounded-t-full" style="height: 45%;"></div>
+<div class="w-full bg-primary/20 rounded-t-full" style="height: 80%;"></div>
+<div class="w-full bg-primary/40 rounded-t-full" style="height: 70%;"></div>
+<div class="w-full bg-primary rounded-t-full" style="height: 90%;"></div>
+<div class="w-full bg-primary/30 rounded-t-full" style="height: 55%;"></div>
+</div>
+</section>
+</main>
+<!-- Bottom Navigation Bar -->
+<nav class="fixed bottom-0 left-0 right-0 bg-white dark:bg-slate-900 border-t border-accent-beige dark:border-slate-800 px-6 pb-6 pt-3 flex justify-between items-center z-50">
+<a class="flex flex-col items-center gap-1 text-primary" href="#">
+<span class="material-symbols-outlined fill-1">home</span>
+<span class="text-[10px] font-bold uppercase tracking-tighter">Home</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-slate-400" href="#">
+<span class="material-symbols-outlined">book</span>
+<span class="text-[10px] font-bold uppercase tracking-tighter">Journal</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-slate-400" href="#">
+<span class="material-symbols-outlined">hub</span>
+<span class="text-[10px] font-bold uppercase tracking-tighter">Mesh</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-slate-400" href="#">
+<span class="material-symbols-outlined">insights</span>
+<span class="text-[10px] font-bold uppercase tracking-tighter">Insights</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-slate-400" href="#">
+<span class="material-symbols-outlined">person</span>
+<span class="text-[10px] font-bold uppercase tracking-tighter">Profile</span>
+</a>
+</nav>
+</body></html>

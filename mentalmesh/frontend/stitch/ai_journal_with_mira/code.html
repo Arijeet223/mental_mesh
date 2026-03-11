@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              colors: {
+                "primary": "#6e30e8",
+                "background-light": "#f6f6f8",
+                "background-dark": "#161121",
+                "lavender-soft": "#e9e4f5",
+                "teal-soft": "#e0f2f1",
+              },
+              fontFamily: {
+                "display": ["Plus Jakarta Sans"]
+              },
+              borderRadius: {"DEFAULT": "0.5rem", "lg": "1rem", "xl": "1.5rem", "full": "9999px"},
+            },
+          },
+        }
+    </script>
+<title>MentalMesh - Journal</title>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100 antialiased">
+<div class="relative flex h-screen w-full flex-col overflow-hidden max-w-md mx-auto bg-background-light dark:bg-background-dark border-x border-slate-200 dark:border-slate-800">
+<!-- Header -->
+<header class="flex items-center justify-between p-4 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-md sticky top-0 z-10">
+<button class="flex size-10 items-center justify-center rounded-full hover:bg-slate-200 dark:hover:bg-slate-800 transition-colors">
+<span class="material-symbols-outlined text-slate-600 dark:text-slate-400">arrow_back</span>
+</button>
+<h2 class="text-lg font-bold tracking-tight">MentalMesh</h2>
+<button class="flex size-10 items-center justify-center rounded-full hover:bg-slate-200 dark:hover:bg-slate-800 transition-colors">
+<span class="material-symbols-outlined text-slate-600 dark:text-slate-400">settings</span>
+</button>
+</header>
+<!-- Main Content (Scrollable) -->
+<main class="flex-1 overflow-y-auto px-4 pb-24">
+<!-- Profile Greeting Section -->
+<div class="flex flex-col items-center py-8 gap-4">
+<div class="relative">
+<div class="size-24 rounded-full bg-gradient-to-tr from-primary/30 to-teal-soft border-4 border-white dark:border-slate-800 shadow-sm overflow-hidden bg-center bg-cover" data-alt="User profile photo with a friendly expression" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCI6iC8uQIlqgQ1D053iM2MFKGRM9UFucJrJEfx9aJFGsJJUMMo9Ure3au7sxVacIGDM2Gt5PvZBmf-Kty23tDNaSn0vtmhcE6xVrMHRZaBl642fWsl0g6rMWBsWp4cHAXsgt6YVFXvYxWg1vOfnXVxrppsOAUpOVn2HhrPdjjsk_AEH8NMInoj6k3bzjhSgj4cEdx_S3qOAe3lYRDmIEuNjguc1tIsSw_e4hSOTvOcEvtkqdveAQ1S7ffsmRfAjzICqlOOPINMGm8');">
+</div>
+<div class="absolute bottom-0 right-0 size-6 bg-green-500 border-2 border-white dark:border-slate-800 rounded-full"></div>
+</div>
+<div class="text-center">
+<h1 class="text-2xl font-bold tracking-tight">Journaling</h1>
+<p class="text-slate-500 dark:text-slate-400 text-sm mt-1">Your safe space for reflection</p>
+</div>
+</div>
+<!-- Chat/Journal Area -->
+<div class="flex flex-col gap-6">
+<!-- Previous Snippet (User) -->
+<div class="flex justify-end items-end gap-3">
+<div class="flex flex-col gap-1 items-end max-w-[85%]">
+<p class="text-slate-400 text-xs font-medium px-1">You</p>
+<div class="bg-primary text-white px-5 py-3 rounded-2xl rounded-tr-none shadow-sm">
+<p class="text-[15px] leading-relaxed">I've been feeling pretty overwhelmed with work today...</p>
+</div>
+</div>
+<div class="size-8 rounded-full bg-slate-200 flex-shrink-0 bg-center bg-cover" data-alt="Small user avatar thumbnail" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBx6eN2CAJ6khvOo1x1p8n2ISx2ZdT5xPOB0giirrDUV0GP9a6oBUE6Ll3II62UF-guiEdbah_CQ1xxSEuB3sQqaXfn77-d0u4Q6voa-DWlmfHXWOgIRWnTA41-61oP84M4x5CuJelXQHocNOoEfGv_IDQKvC_7UIO3QKAVlKRlI-jQEpkfpbjBhUa9FdyriN_p-irxSbF2321cVGx6Am6Kb9EFe0Qm-ta1wcZkO6VIHJ9DFSPxnmON6JUBkkXNE0qgdDzlVy5IuRI');"></div>
+</div>
+<!-- AI Response (Mira) -->
+<div class="flex items-end gap-3">
+<div class="size-8 rounded-full bg-primary/20 flex items-center justify-center flex-shrink-0 text-primary">
+<span class="material-symbols-outlined text-sm">auto_awesome</span>
+</div>
+<div class="flex flex-col gap-1 items-start max-w-[85%]">
+<p class="text-primary/70 text-xs font-medium px-1">Mira</p>
+<div class="bg-lavender-soft dark:bg-primary/20 text-slate-800 dark:text-slate-100 px-5 py-3 rounded-2xl rounded-tl-none shadow-sm">
+<p class="text-[15px] leading-relaxed">That sounds exhausting. I've noticed this often happens before a busy week. Would you like to try a wind-down exercise?</p>
+</div>
+</div>
+</div>
+<!-- New Input Area (Placeholder/Active Writing) -->
+<div class="mt-4 p-6 rounded-3xl bg-white dark:bg-slate-900 border border-slate-100 dark:border-slate-800 shadow-sm flex flex-col gap-4">
+<textarea class="w-full bg-transparent border-none focus:ring-0 text-lg placeholder-slate-400 resize-none min-h-[120px] p-0" placeholder="How are you feeling right now, Alex?"></textarea>
+<div class="flex items-center justify-between mt-4">
+<div class="flex gap-2">
+<button class="size-10 rounded-full bg-teal-soft text-teal-700 flex items-center justify-center">
+<span class="material-symbols-outlined">image</span>
+</button>
+<button class="size-10 rounded-full bg-lavender-soft text-primary flex items-center justify-center">
+<span class="material-symbols-outlined">mood</span>
+</button>
+</div>
+<div class="flex items-center gap-3">
+<button class="size-14 rounded-full bg-primary text-white flex items-center justify-center shadow-lg shadow-primary/30 hover:scale-105 active:scale-95 transition-transform">
+<span class="material-symbols-outlined text-3xl">mic</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- Bottom Navigation Bar -->
+<nav class="absolute bottom-0 left-0 right-0 bg-white/90 dark:bg-slate-900/90 backdrop-blur-lg border-t border-slate-100 dark:border-slate-800 px-6 py-3">
+<div class="flex justify-between items-center max-w-sm mx-auto">
+<a class="flex flex-col items-center gap-1 text-primary" href="#">
+<span class="material-symbols-outlined fill-1">edit_note</span>
+<span class="text-[10px] font-bold">Journal</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-slate-400 dark:text-slate-500 hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined">bar_chart</span>
+<span class="text-[10px] font-medium">Insights</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-slate-400 dark:text-slate-500 hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined">air</span>
+<span class="text-[10px] font-medium">Exercises</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-slate-400 dark:text-slate-500 hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined">person</span>
+<span class="text-[10px] font-medium">Profile</span>
+</a>
+</div>
+</nav>
+<!-- Floating Action Button for Send (Optional style) -->
+<div class="absolute bottom-24 right-6">
+<button class="size-12 rounded-full bg-slate-900 dark:bg-white text-white dark:text-slate-900 flex items-center justify-center shadow-xl">
+<span class="material-symbols-outlined">send</span>
+</button>
+</div>
+</div>
+</body></html>

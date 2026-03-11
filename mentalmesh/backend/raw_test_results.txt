@@ -1,0 +1,7 @@
+=== Direct Appwrite Insert Test ===
+
+
+APPWRITE ERROR!
+Message: Invalid document structure: Unknown attribute: "mira_response"
+Code: 400
+Type: document_invalid_structure

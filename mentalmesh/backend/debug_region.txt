@@ -1,0 +1,25 @@
+
+--- Testing Endpoint: https://cloud.appwrite.io/v1 | Project ID: 69afa4b1002be807660c ---
+Failed: Project is not accessible in this region. Please make sure you are using the correct endpoint
+
+--- Testing Endpoint: https://cloud.appwrite.io/v1 | Project ID: nyc-69afa4b1002be807660c ---
+Failed: Project with the requested ID could not be found. Please check the value of the X-Appwrite-Project header to ensure the correct project ID is being used.
+
+--- Testing Endpoint: https://nyc.cloud.appwrite.io/v1 | Project ID: 69afa4b1002be807660c ---
+SUCCESS! -> Endpoint: https://nyc.cloud.appwrite.io/v1, Project: 69afa4b1002be807660c
+Response: {'total': 1, 'databases': [{'$id': '69afa4da000f28d27066', 'name': 'mental mesh', '$createdAt': '2026-03-10T04:58:03.658+00:00', '$updatedAt': '2026-03-10T04:58:03.658+00:00', 'enabled': True, 'type': 'tablesdb', 'policies': [], 'archives': []}]}
+
+--- Testing Endpoint: https://nyc.cloud.appwrite.io/v1 | Project ID: nyc-69afa4b1002be807660c ---
+Failed: Project with the requested ID could not be found. Please check the value of the X-Appwrite-Project header to ensure the correct project ID is being used.
+
+--- Testing Endpoint: https://nyc1.cloud.appwrite.io/v1 | Project ID: 69afa4b1002be807660c ---
+Failed: HTTPSConnectionPool(host='nyc1.cloud.appwrite.io', port=443): Max retries exceeded with url: /v1/databases (Caused by NameResolutionError("HTTPSConnection(host='nyc1.cloud.appwrite.io', port=443): Failed to resolve 'nyc1.cloud.appwrite.io' ([Errno 11001] getaddrinfo failed)"))
+
+--- Testing Endpoint: https://nyc1.cloud.appwrite.io/v1 | Project ID: nyc-69afa4b1002be807660c ---
+Failed: HTTPSConnectionPool(host='nyc1.cloud.appwrite.io', port=443): Max retries exceeded with url: /v1/databases (Caused by NameResolutionError("HTTPSConnection(host='nyc1.cloud.appwrite.io', port=443): Failed to resolve 'nyc1.cloud.appwrite.io' ([Errno 11001] getaddrinfo failed)"))
+
+--- Testing Endpoint: https://ny.cloud.appwrite.io/v1 | Project ID: 69afa4b1002be807660c ---
+Failed: HTTPSConnectionPool(host='ny.cloud.appwrite.io', port=443): Max retries exceeded with url: /v1/databases (Caused by NameResolutionError("HTTPSConnection(host='ny.cloud.appwrite.io', port=443): Failed to resolve 'ny.cloud.appwrite.io' ([Errno 11001] getaddrinfo failed)"))
+
+--- Testing Endpoint: https://ny.cloud.appwrite.io/v1 | Project ID: nyc-69afa4b1002be807660c ---
+Failed: HTTPSConnectionPool(host='ny.cloud.appwrite.io', port=443): Max retries exceeded with url: /v1/databases (Caused by NameResolutionError("HTTPSConnection(host='ny.cloud.appwrite.io', port=443): Failed to resolve 'ny.cloud.appwrite.io' ([Errno 11001] getaddrinfo failed)"))

@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#3617cf",
+                        "background-light": "#fdfaf6", // Light beige theme
+                        "background-dark": "#141121",
+                        "node-bg": "#ffffff",
+                    },
+                    fontFamily: {
+                        "display": ["Plus Jakarta Sans"]
+                    },
+                    borderRadius: {"DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        body { font-family: 'Plus Jakarta Sans', sans-serif; }
+        .mesh-gradient {
+            background: radial-gradient(circle at 50% 50%, rgba(54, 23, 207, 0.05) 0%, rgba(253, 250, 246, 1) 100%);
+        }
+        .glow-line {
+            stroke: #3617cf;
+            stroke-opacity: 0.2;
+            filter: blur(1px);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light text-slate-900 font-display">
+<div class="relative flex h-screen w-full flex-col overflow-hidden">
+<!-- Header -->
+<div class="flex items-center bg-transparent p-4 pb-2 justify-between z-10">
+<div class="text-primary flex size-12 shrink-0 items-center justify-start">
+<span class="material-symbols-outlined text-3xl">psychology</span>
+</div>
+<h2 class="text-slate-900 text-lg font-bold leading-tight tracking-tight flex-1 text-center">Mental Mesh</h2>
+<div class="flex w-12 items-center justify-end">
+<button class="flex size-10 items-center justify-center rounded-full bg-white/80 shadow-sm border border-slate-100">
+<span class="material-symbols-outlined text-slate-700">search</span>
+</button>
+</div>
+</div>
+<!-- Graph View Area -->
+<div class="relative flex-1 @container overflow-hidden mesh-gradient">
+<!-- SVG Connections (Mockup) -->
+<svg class="absolute inset-0 w-full h-full pointer-events-none">
+<line class="glow-line" stroke-width="2" x1="30%" x2="50%" y1="25%" y2="45%"></line>
+<line class="glow-line" stroke-width="2" x1="50%" x2="75%" y1="45%" y2="30%"></line>
+<line class="glow-line" stroke-width="2" x1="50%" x2="40%" y1="45%" y2="70%"></line>
+<line class="glow-line" stroke-width="2" x1="40%" x2="15%" y1="70%" y2="55%"></line>
+<line class="glow-line" stroke-width="2" x1="75%" x2="85%" y1="30%" y2="60%"></line>
+<line class="glow-line" stroke-width="2" x1="50%" x2="85%" y1="45%" y2="60%"></line>
+</svg>
+<!-- Floating Nodes -->
+<!-- Work -->
+<div class="absolute left-[25%] top-[20%] -translate-x-1/2 -translate-y-1/2">
+<div class="flex items-center gap-2 bg-white px-4 py-2 rounded-full shadow-lg border border-primary/10">
+<span class="material-symbols-outlined text-primary text-sm">work</span>
+<span class="text-sm font-semibold">Work</span>
+</div>
+</div>
+<!-- Anxiety (Active/Large) -->
+<div class="absolute left-[50%] top-[45%] -translate-x-1/2 -translate-y-1/2">
+<div class="flex flex-col items-center justify-center bg-white p-6 rounded-full shadow-xl border-2 border-primary ring-8 ring-primary/5">
+<span class="material-symbols-outlined text-primary text-2xl mb-1">priority_high</span>
+<span class="text-sm font-bold">Anxiety</span>
+</div>
+</div>
+<!-- Social -->
+<div class="absolute left-[78%] top-[28%] -translate-x-1/2 -translate-y-1/2">
+<div class="flex items-center gap-2 bg-white px-4 py-2 rounded-full shadow-lg border border-primary/10">
+<span class="material-symbols-outlined text-primary text-sm">groups</span>
+<span class="text-sm font-semibold">Social</span>
+</div>
+</div>
+<!-- Sleep -->
+<div class="absolute left-[18%] top-[55%] -translate-x-1/2 -translate-y-1/2">
+<div class="flex items-center gap-2 bg-white px-4 py-2 rounded-full shadow-lg border border-primary/10">
+<span class="material-symbols-outlined text-primary text-sm">bedtime</span>
+<span class="text-sm font-semibold">Sleep</span>
+</div>
+</div>
+<!-- Morning Walk -->
+<div class="absolute left-[45%] top-[72%] -translate-x-1/2 -translate-y-1/2">
+<div class="flex items-center gap-2 bg-white px-5 py-2.5 rounded-full shadow-lg border border-primary/20 bg-primary/5">
+<span class="material-symbols-outlined text-primary text-sm">directions_walk</span>
+<span class="text-sm font-bold text-primary">Morning Walk</span>
+</div>
+</div>
+<!-- More nodes... -->
+<div class="absolute left-[82%] top-[65%] -translate-x-1/2 -translate-y-1/2 opacity-60">
+<div class="flex items-center gap-2 bg-white px-3 py-1.5 rounded-full shadow-md border border-slate-100">
+<span class="material-symbols-outlined text-slate-400 text-xs">restaurant</span>
+<span class="text-xs font-medium text-slate-500">Diet</span>
+</div>
+</div>
+<!-- Zoom/Nav Controls -->
+<div class="absolute right-4 top-1/2 -translate-y-1/2 flex flex-col gap-2">
+<button class="flex size-10 items-center justify-center rounded-full bg-white shadow-md border border-slate-100 text-slate-700">
+<span class="material-symbols-outlined">add</span>
+</button>
+<button class="flex size-10 items-center justify-center rounded-full bg-white shadow-md border border-slate-100 text-slate-700">
+<span class="material-symbols-outlined">remove</span>
+</button>
+<button class="flex size-10 items-center justify-center rounded-full bg-white shadow-md border border-slate-100 text-primary mt-4">
+<span class="material-symbols-outlined">near_me</span>
+</button>
+</div>
+<!-- Quick Insight Card -->
+<div class="absolute bottom-4 left-4 right-4 z-20">
+<div class="flex flex-col @xl:flex-row items-center gap-4 bg-white p-4 rounded-xl shadow-2xl border border-primary/10">
+<div class="size-16 shrink-0 rounded-lg bg-primary/10 flex items-center justify-center overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Abstract soft green nature pattern for wellness" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBWjedKXVoOEpvkdL2cxAElCEVYmrGLFaDRdgWzRhmWsZA5uRRMhk106zKQTznbOOr3571inEJTIsr9pJMKzie0neI6Gtzq3oJs0fDC9OlQQl7Z7jc95AzmWyg6WJhSTeO0q3GmzSRDIhEz0B1zPKPdT4EhkWcoX0XVUreox7BncwQG3tiWvBTqWMXw7CRcNN3nwvpTYqlvx2XHXdbrgqneP6908930yitMA2orX-9UtS3FjmZ4yzf1iAwfX3CWTXB6DSR_pzNpZbo"/>
+</div>
+<div class="flex-1">
+<p class="text-slate-900 text-base font-bold leading-tight">Quick Insight</p>
+<p class="text-slate-500 text-sm font-normal mt-1">Your <span class="text-primary font-semibold">Morning Walk</span> is strongly correlated with reduced <span class="text-primary font-semibold">Anxiety</span> today.</p>
+</div>
+<button class="w-full @xl:w-auto bg-primary text-white text-sm font-bold py-2 px-6 rounded-full">
+                        Expand
+                    </button>
+</div>
+</div>
+</div>
+<!-- Bottom Navigation -->
+<div class="flex gap-2 border-t border-slate-100 bg-white px-4 pb-6 pt-2 z-30">
+<a class="flex flex-1 flex-col items-center justify-end gap-1 text-slate-400" href="#">
+<div class="flex h-8 items-center justify-center">
+<span class="material-symbols-outlined">home</span>
+</div>
+<p class="text-[10px] font-medium leading-normal">Home</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-end gap-1 text-primary" href="#">
+<div class="flex h-8 items-center justify-center">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1">share_reviews</span>
+</div>
+<p class="text-[10px] font-bold leading-normal">Mesh</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-end gap-1 text-slate-400" href="#">
+<div class="flex h-8 items-center justify-center">
+<span class="material-symbols-outlined">menu_book</span>
+</div>
+<p class="text-[10px] font-medium leading-normal">Journal</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-end gap-1 text-slate-400" href="#">
+<div class="flex h-8 items-center justify-center">
+<span class="material-symbols-outlined">monitoring</span>
+</div>
+<p class="text-[10px] font-medium leading-normal">Stats</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-end gap-1 text-slate-400" href="#">
+<div class="flex h-8 items-center justify-center">
+<span class="material-symbols-outlined">person</span>
+</div>
+<p class="text-[10px] font-medium leading-normal">Profile</p>
+</a>
+</div>
+</div>
+</body></html>

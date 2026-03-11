@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>MentalMesh Onboarding</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              colors: {
+                "primary": "#6e30e8",
+                "background-light": "#f6f6f8",
+                "background-dark": "#161121",
+                "accent-teal": "#2dd4bf",
+                "soft-lavender": "#d7d0e7"
+              },
+              fontFamily: {
+                "display": ["Plus Jakarta Sans"]
+              },
+              borderRadius: {"DEFAULT": "0.5rem", "lg": "1rem", "xl": "1.5rem", "full": "9999px"},
+            },
+          },
+        }
+      </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display antialiased">
+<div class="relative flex min-h-screen w-full flex-col overflow-x-hidden">
+<!-- Top App Bar / Brand Header -->
+<header class="flex items-center justify-center p-6 bg-transparent">
+<h2 class="text-slate-900 dark:text-slate-100 text-xl font-bold tracking-tight">MentalMesh</h2>
+</header>
+<main class="flex-1 flex flex-col items-center px-6">
+<!-- Hero Illustration Container -->
+<div class="@container w-full max-w-md mt-4">
+<div class="@[480px]:px-4">
+<div class="relative w-full aspect-square rounded-xl overflow-hidden bg-gradient-to-br from-primary/10 to-accent-teal/10 flex items-center justify-center" data-alt="Soft illustration of person within glowing supportive network mesh" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDCs3HCKbQp5CCfEN7dkhGc4WYW73DW0Ic7P4S66qrsruFHaWU6VWNx6o-FxO4PdwqAvhrDFslixHI9_WhbFCJxIoHxLKQdWsJ0em7rz99Ge0R_TvG3vr45Bfgtb2hnKHc1i85__pugwsQjnoHzNTVLlVBHmYh14MXVArRwXaoDGOzOSVfKFQxLETm6T8VxcT0rAPvt4kxm3CHVJVNNIHBGLJNN-HvvN2hQOVUPNr1pecjF1aiR-lc0MhVez3dunOtcPoqwFMsHJlI");'>
+<!-- Overlay gradient for soft feel -->
+<div class="absolute inset-0 bg-gradient-to-t from-background-light/80 via-transparent to-transparent"></div>
+<!-- Symbolic Icon floating in the center if image fails to load or for style -->
+<div class="absolute inset-0 flex items-center justify-center">
+<span class="material-symbols-outlined text-primary text-8xl opacity-20">hub</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Content Area -->
+<div class="w-full max-w-md flex flex-col items-center pt-10 pb-8 text-center">
+<h1 class="text-slate-900 dark:text-slate-100 text-4xl font-bold leading-tight tracking-tight mb-4">
+                    Your emotions, <br/><span class="text-primary">mapped.</span>
+</h1>
+<p class="text-slate-600 dark:text-slate-400 text-lg leading-relaxed px-2">
+                    Welcome to MentalMesh, your proactive emotional immune system. Let's start your journey to resilience.
+                </p>
+<!-- Page Indicator -->
+<div class="flex flex-row items-center justify-center gap-2.5 py-8">
+<div class="h-2 w-6 rounded-full bg-primary"></div>
+<div class="h-2 w-2 rounded-full bg-primary/20"></div>
+<div class="h-2 w-2 rounded-full bg-primary/20"></div>
+</div>
+</div>
+</main>
+<!-- Fixed Bottom Action Area -->
+<footer class="w-full max-w-md mx-auto px-6 pb-12 pt-4">
+<button class="w-full bg-primary hover:bg-primary/90 text-white font-bold py-4 rounded-xl shadow-lg shadow-primary/25 transition-colors flex items-center justify-center gap-2 group">
+<span>Get Started</span>
+<span class="material-symbols-outlined text-lg">arrow_forward</span>
+</button>
+<p class="mt-6 text-center text-sm text-slate-500 dark:text-slate-500">
+                Already have an account? <a class="text-primary font-semibold" href="#">Sign In</a>
+</p>
+</footer>
+<!-- Decorative soft glow backgrounds -->
+<div class="fixed top-[-10%] left-[-10%] w-[40%] h-[40%] bg-primary/5 rounded-full blur-[100px] pointer-events-none"></div>
+<div class="fixed bottom-[5%] right-[-10%] w-[50%] h-[50%] bg-accent-teal/5 rounded-full blur-[100px] pointer-events-none"></div>
+</div>
+</body></html>

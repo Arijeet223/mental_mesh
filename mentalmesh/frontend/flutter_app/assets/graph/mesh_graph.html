@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mental Mesh Graph</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      background: linear-gradient(135deg, #0d0d1a 0%, #1a0d2e 100%);
+      overflow: hidden;
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    }
+    svg { width: 100vw; height: 100vh; }
+
+    .node circle {
+      stroke-width: 2.5;
+      cursor: pointer;
+      filter: drop-shadow(0 0 8px currentColor);
+    }
+    .node text {
+      font-size: 11px;
+      fill: #fff;
+      pointer-events: none;
+      text-shadow: 0 1px 3px rgba(0,0,0,0.8);
+    }
+    .link {
+      stroke: rgba(255,255,255,0.2);
+      stroke-linecap: round;
+    }
+    .tooltip {
+      position: absolute;
+      background: rgba(20,10,40,0.9);
+      border: 1px solid rgba(150,100,255,0.4);
+      border-radius: 10px;
+      padding: 8px 12px;
+      color: #fff;
+      font-size: 12px;
+      pointer-events: none;
+      opacity: 0;
+      transition: opacity 0.2s;
+    }
+  </style>
+</head>
+<body>
+  <div class="tooltip" id="tooltip"></div>
+  <svg id="graph"></svg>
+
+  <!-- D3.js v7 via CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/d3@7/dist/d3.min.js"></script>
+  <script>
+    // ── Default demo data ──────────────────────────────────────────────────────
+    let graphData = {
+      nodes: [
+        { id: "anxiety",   label: "Anxiety",     type: "emotion", weight: 3 },
+        { id: "work",      label: "Work Stress",  type: "trigger", weight: 2 },
+        { id: "sleep",     label: "Poor Sleep",   type: "trigger", weight: 1.5 },
+        { id: "calm",      label: "Calm",         type: "emotion", weight: 2 },
+        { id: "exercise",  label: "Exercise",     type: "trigger", weight: 1 },
+        { id: "sadness",   label: "Sadness",      type: "emotion", weight: 2.5 },
+        { id: "family",    label: "Family",       type: "trigger", weight: 1.2 }
+      ],
+      links: [
+        { source: "work",     target: "anxiety",  value: 2   },
+        { source: "sleep",    target: "anxiety",  value: 1.5 },
+        { source: "exercise", target: "calm",     value: 1   },
+        { source: "family",   target: "sadness",  value: 1.2 },
+        { source: "sleep",    target: "sadness",  value: 0.8 }
+      ]
+    };
+
+    // ── Color palette ──────────────────────────────────────────────────────────
+    const emotionColor = "#9c6fff";  // violet
+    const triggerColor  = "#00c9a7"; // teal
+    const tooltip = document.getElementById("tooltip");
+
+    function getColor(d) {
+      return d.type === "emotion" ? emotionColor : triggerColor;
+    }
+
+    // ── Render function ────────────────────────────────────────────────────────
+    function render(data) {
+      d3.select("#graph").selectAll("*").remove();
+
+      const width  = window.innerWidth;
+      const height = window.innerHeight;
+
+      const svg = d3.select("#graph")
+        .attr("viewBox", [0, 0, width, height]);
+
+      // Arrow marker
+      svg.append("defs").append("marker")
+        .attr("id", "arrow")
+        .attr("viewBox", "0 -5 10 10")
+        .attr("refX", 22)
+        .attr("markerWidth", 6)
+        .attr("markerHeight", 6)
+        .attr("orient", "auto")
+        .append("path")
+        .attr("d", "M0,-5L10,0L0,5")
+        .attr("fill", "rgba(255,255,255,0.3)");
+
+      // Force simulation
+      const sim = d3.forceSimulation(data.nodes)
+        .force("link", d3.forceLink(data.links)
+          .id(d => d.id)
+          .distance(d => 80 + d.value * 20))
+        .force("charge", d3.forceManyBody().strength(-200))
+        .force("center", d3.forceCenter(width / 2, height / 2))
+        .force("collision", d3.forceCollide().radius(d => 20 + d.weight * 8));
+
+      // Links
+      const link = svg.append("g").selectAll("line")
+        .data(data.links)
+        .join("line")
+        .attr("class", "link")
+        .attr("stroke-width", d => Math.sqrt(d.value) * 1.5)
+        .attr("marker-end", "url(#arrow)");
+
+      // Nodes
+      const node = svg.append("g").selectAll("g")
+        .data(data.nodes)
+        .join("g")
+        .attr("class", "node")
+        .call(d3.drag()
+          .on("start", (event, d) => { if (!event.active) sim.alphaTarget(0.3).restart(); d.fx = d.x; d.fy = d.y; })
+          .on("drag",  (event, d) => { d.fx = event.x; d.fy = event.y; })
+          .on("end",   (event, d) => { if (!event.active) sim.alphaTarget(0); d.fx = null; d.fy = null; }));
+
+      node.append("circle")
+        .attr("r", d => 12 + d.weight * 5)
+        .attr("fill", d => getColor(d) + "cc")
+        .attr("stroke", d => getColor(d))
+        .on("mouseover", (event, d) => {
+          tooltip.style.opacity = 1;
+          tooltip.innerHTML = `<strong>${d.label}</strong><br/>Type: ${d.type}<br/>Weight: ${d.weight}`;
+        })
+        .on("mousemove", (event) => {
+          tooltip.style.left = (event.pageX + 12) + "px";
+          tooltip.style.top  = (event.pageY - 28) + "px";
+        })
+        .on("mouseout", () => { tooltip.style.opacity = 0; });
+
+      node.append("text")
+        .attr("dy", d => 16 + d.weight * 5 + 4)
+        .attr("text-anchor", "middle")
+        .text(d => d.label);
+
+      sim.on("tick", () => {
+        link
+          .attr("x1", d => d.source.x)
+          .attr("y1", d => d.source.y)
+          .attr("x2", d => d.target.x)
+          .attr("y2", d => d.target.y);
+        node.attr("transform", d => `translate(${d.x},${d.y})`);
+      });
+    }
+
+    // ── Flutter → WebView message bridge ──────────────────────────────────────
+    // Flutter calls: controller.runJavaScript("loadGraph(JSON.stringify({...}))");
+    function loadGraph(jsonString) {
+      try {
+        graphData = (typeof jsonString === 'string') ? JSON.parse(jsonString) : jsonString;
+        render(graphData);
+      } catch (e) {
+        console.error("loadGraph error:", e);
+      }
+    }
+
+    // Initial render
+    render(graphData);
+    window.addEventListener("resize", () => render(graphData));
+  </script>
+</body>
+</html>

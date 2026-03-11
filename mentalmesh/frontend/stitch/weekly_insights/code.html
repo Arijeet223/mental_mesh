@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>MentalMesh - Weekly Insight</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#6e30e8",
+                        "background-light": "#f6f6f8",
+                        "background-dark": "#161121",
+                    },
+                    fontFamily: {
+                        "display": ["Plus Jakarta Sans"]
+                    },
+                    borderRadius: {"DEFAULT": "0.5rem", "lg": "1rem", "xl": "1.5rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100 antialiased">
+<div class="relative flex min-h-screen w-full flex-col overflow-x-hidden pb-20">
+<!-- Header -->
+<header class="flex items-center bg-background-light dark:bg-background-dark p-4 sticky top-0 z-10 border-b border-primary/10">
+<div class="text-primary flex size-10 shrink-0 items-center justify-center rounded-full hover:bg-primary/10 cursor-pointer">
+<span class="material-symbols-outlined">arrow_back</span>
+</div>
+<h2 class="text-lg font-bold leading-tight flex-1 text-center pr-10">Weekly Insight</h2>
+<div class="flex w-10 items-center justify-end">
+<button class="text-primary hover:bg-primary/10 p-2 rounded-full">
+<span class="material-symbols-outlined">share</span>
+</button>
+</div>
+</header>
+<main class="flex-1 px-4 py-6 max-w-2xl mx-auto w-full">
+<!-- Mira's AI Summary Card -->
+<div class="bg-primary/10 dark:bg-primary/20 rounded-xl p-5 mb-8 border border-primary/20">
+<div class="flex items-center gap-3 mb-3">
+<div class="size-10 rounded-full bg-primary flex items-center justify-center text-white shadow-lg">
+<span class="material-symbols-outlined">auto_awesome</span>
+</div>
+<div>
+<p class="text-sm font-bold text-primary">Mira</p>
+<p class="text-xs opacity-70">AI Mental Health Companion</p>
+</div>
+</div>
+<p class="text-lg font-medium leading-relaxed italic">
+                    "Your social connection is up 15% this week. This is helping your resilience. Keep nurturing those bonds!"
+                </p>
+</div>
+<!-- Mesh Score Trend Section -->
+<div class="mb-8">
+<h2 class="text-xl font-bold mb-4">Mesh Score Trend</h2>
+<div class="bg-white dark:bg-slate-800/50 rounded-xl p-6 shadow-sm border border-slate-200 dark:border-slate-700">
+<div class="flex justify-between items-end mb-6">
+<div>
+<p class="text-sm font-medium opacity-60">Overall Resilience</p>
+<div class="flex items-baseline gap-2">
+<span class="text-4xl font-bold">78</span>
+<span class="text-sm font-bold text-green-500 flex items-center gap-0.5">
+<span class="material-symbols-outlined text-sm">trending_up</span>
+                                    +5%
+                                </span>
+</div>
+</div>
+<p class="text-xs font-medium text-primary bg-primary/10 px-2 py-1 rounded">Last 7 days</p>
+</div>
+<div class="relative h-40 w-full mb-4">
+<svg class="w-full h-full" fill="none" preserveaspectratio="none" viewbox="0 0 478 150" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<lineargradient id="chartGradient" x1="0" x2="0" y1="0" y2="1">
+<stop offset="0%" stop-color="#6e30e8" stop-opacity="0.3"></stop>
+<stop offset="100%" stop-color="#6e30e8" stop-opacity="0"></stop>
+</lineargradient>
+</defs>
+<path d="M0 109C18.1538 109 18.1538 21 36.3077 21C54.4615 21 54.4615 41 72.6154 41C90.7692 41 90.7692 93 108.923 93C127.077 93 127.077 33 145.231 33C163.385 33 163.385 101 181.538 101C199.692 101 199.692 61 217.846 61C236 61 236 45 254.154 45C272.308 45 272.308 121 290.462 121C308.615 121 308.615 149 326.769 149C344.923 149 344.923 1 363.077 1C381.231 1 381.231 81 399.385 81C417.538 81 417.538 129 435.692 129C453.846 129 453.846 25 472 25V149H0V109Z" fill="url(#chartGradient)"></path>
+<path d="M0 109C18.1538 109 18.1538 21 36.3077 21C54.4615 21 54.4615 41 72.6154 41C90.7692 41 90.7692 93 108.923 93C127.077 93 127.077 33 145.231 33C163.385 33 163.385 101 181.538 101C199.692 101 199.692 61 217.846 61C236 61 236 45 254.154 45C272.308 45 272.308 121 290.462 121C308.615 121 308.615 149 326.769 149C344.923 149 344.923 1 363.077 1C381.231 1 381.231 81 399.385 81C417.538 81 417.538 129 435.692 129C453.846 129 453.846 25 472 25" stroke="#6e30e8" stroke-linecap="round" stroke-width="3"></path>
+</svg>
+</div>
+<div class="flex justify-between text-[11px] font-bold text-slate-400 uppercase tracking-widest">
+<span>Mon</span>
+<span>Tue</span>
+<span>Wed</span>
+<span>Thu</span>
+<span>Fri</span>
+<span>Sat</span>
+<span>Sun</span>
+</div>
+</div>
+</div>
+<!-- Top Triggers Section -->
+<div>
+<div class="flex items-center justify-between mb-4">
+<h3 class="text-xl font-bold">Top Triggers</h3>
+<span class="material-symbols-outlined text-slate-400">info</span>
+</div>
+<div class="flex flex-wrap gap-3">
+<div class="flex items-center gap-2 px-4 py-2 bg-rose-100 dark:bg-rose-900/30 text-rose-700 dark:text-rose-300 rounded-full border border-rose-200 dark:border-rose-800/50">
+<span class="material-symbols-outlined text-sm">work</span>
+<span class="text-sm font-medium">Work Projects</span>
+</div>
+<div class="flex items-center gap-2 px-4 py-2 bg-amber-100 dark:bg-amber-900/30 text-amber-700 dark:text-amber-300 rounded-full border border-amber-200 dark:border-amber-800/50">
+<span class="material-symbols-outlined text-sm">bedtime</span>
+<span class="text-sm font-medium">Lack of Sleep</span>
+</div>
+<div class="flex items-center gap-2 px-4 py-2 bg-indigo-100 dark:bg-indigo-900/30 text-indigo-700 dark:text-indigo-300 rounded-full border border-indigo-200 dark:border-indigo-800/50">
+<span class="material-symbols-outlined text-sm">coffee</span>
+<span class="text-sm font-medium">Caffeine Intake</span>
+</div>
+<div class="flex items-center gap-2 px-4 py-2 bg-sky-100 dark:bg-sky-900/30 text-sky-700 dark:text-sky-300 rounded-full border border-sky-200 dark:border-sky-800/50">
+<span class="material-symbols-outlined text-sm">cloud</span>
+<span class="text-sm font-medium">Cloudy Weather</span>
+</div>
+</div>
+</div>
+<!-- Focus for next week -->
+<div class="mt-10 p-5 bg-white dark:bg-slate-800/30 rounded-xl border border-slate-200 dark:border-slate-700">
+<p class="text-sm font-bold uppercase tracking-wider text-slate-400 mb-3">Goal for next week</p>
+<div class="flex items-start gap-4">
+<div class="size-12 rounded-lg bg-green-500/10 flex items-center justify-center text-green-500">
+<span class="material-symbols-outlined">self_improvement</span>
+</div>
+<div>
+<p class="font-bold">Prioritize Rest</p>
+<p class="text-sm opacity-70">Aim for 7+ hours of sleep to counter the work triggers identified this week.</p>
+</div>
+</div>
+</div>
+</main>
+<!-- Bottom Navigation Bar -->
+<nav class="fixed bottom-0 left-0 right-0 border-t border-slate-200 dark:border-slate-800 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-md px-4 pb-4 pt-2 z-20">
+<div class="max-w-md mx-auto flex justify-between gap-2">
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-slate-400" href="#">
+<span class="material-symbols-outlined">calendar_today</span>
+<p class="text-xs font-medium leading-normal tracking-wide">Today</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-primary" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1">trending_up</span>
+<p class="text-xs font-medium leading-normal tracking-wide">Insights</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-slate-400" href="#">
+<span class="material-symbols-outlined">group</span>
+<p class="text-xs font-medium leading-normal tracking-wide">Community</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-slate-400" href="#">
+<span class="material-symbols-outlined">person</span>
+<p class="text-xs font-medium leading-normal tracking-wide">Profile</p>
+</a>
+</div>
+</nav>
+</div>
+</body></html>

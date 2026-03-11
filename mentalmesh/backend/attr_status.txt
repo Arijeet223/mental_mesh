@@ -1,0 +1,23 @@
+
+=== journals attributes ===
+  - user_id: type=string, status=available, array=False
+  - text: type=string, status=available, array=False
+  - emotion: type=string, status=available, array=False
+  - sentiment_score: type=double, status=available, array=False
+  - intensity: type=double, status=available, array=False
+  - triggers: type=string, status=available, array=True
+  - timestamp: type=datetime, status=available, array=False
+
+=== users attributes ===
+  - user_id: type=string, status=available, array=False
+  - name: type=string, status=available, array=False
+  - support_circle: type=string, status=available, array=True
+  - mesh_score: type=double, status=available, array=False
+  - score_updated_at: type=datetime, status=available, array=False
+
+=== mood_logs attributes ===
+  - user_id: type=string, status=available, array=False
+  - mood: type=integer, status=available, array=False
+  - mood_label: type=string, status=available, array=False
+  - context: type=string, status=available, array=False
+  - timestamp: type=datetime, status=available, array=False

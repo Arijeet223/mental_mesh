@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>MentalMesh - Emotional Goals</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#6e30e8",
+                        "background-light": "#f6f6f8",
+                        "background-dark": "#161121",
+                    },
+                    fontFamily: {
+                        "display": ["Plus Jakarta Sans"]
+                    },
+                    borderRadius: {"DEFAULT": "0.5rem", "lg": "1rem", "xl": "1.5rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100">
+<div class="relative flex h-screen w-full max-w-[480px] mx-auto flex-col overflow-x-hidden">
+<!-- Top App Bar Section -->
+<div class="flex items-center p-4 pb-2 justify-between">
+<button class="text-slate-900 dark:text-slate-100 flex size-12 shrink-0 items-center justify-start">
+<span class="material-symbols-outlined text-2xl">arrow_back</span>
+</button>
+<h2 class="text-slate-900 dark:text-slate-100 text-lg font-bold leading-tight tracking-tight flex-1 text-center pr-12">MentalMesh</h2>
+</div>
+<!-- Progress Indicator -->
+<div class="flex flex-col gap-3 p-6">
+<div class="flex gap-6 justify-between items-center">
+<p class="text-slate-900 dark:text-slate-100 text-sm font-semibold">Your Journey</p>
+<p class="text-slate-500 dark:text-slate-400 text-xs font-medium">Step 2 of 4</p>
+</div>
+<div class="rounded-full bg-primary/20 h-2 w-full overflow-hidden">
+<div class="h-full rounded-full bg-primary" style="width: 50%;"></div>
+</div>
+</div>
+<!-- Header Content -->
+<div class="px-6 pt-4 pb-2">
+<h1 class="text-slate-900 dark:text-slate-100 text-[28px] font-bold leading-tight">Choose your emotional goals</h1>
+<p class="text-slate-600 dark:text-slate-400 text-base mt-2">Select all that apply to help us personalize your experience.</p>
+</div>
+<!-- Selection Cards List -->
+<div class="flex-1 px-6 py-4 space-y-4 overflow-y-auto">
+<!-- Goal Card 1 -->
+<label class="relative flex items-center p-4 rounded-xl border-2 border-primary bg-primary/5 cursor-pointer transition-all">
+<input checked="" class="hidden peer" type="checkbox"/>
+<div class="flex items-center gap-4 w-full">
+<div class="size-12 rounded-lg bg-primary/10 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-3xl">psychology</span>
+</div>
+<div class="flex-1">
+<p class="text-slate-900 dark:text-slate-100 font-semibold text-lg">Reduce Anxiety</p>
+<p class="text-slate-500 dark:text-slate-400 text-sm">Calm your mind and nerves</p>
+</div>
+<div class="size-6 rounded-full border-2 border-primary bg-primary flex items-center justify-center">
+<span class="material-symbols-outlined text-white text-sm font-bold">check</span>
+</div>
+</div>
+</label>
+<!-- Goal Card 2 -->
+<label class="relative flex items-center p-4 rounded-xl border-2 border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 cursor-pointer transition-all">
+<input class="hidden peer" type="checkbox"/>
+<div class="flex items-center gap-4 w-full">
+<div class="size-12 rounded-lg bg-emerald-100 dark:bg-emerald-900/30 flex items-center justify-center text-emerald-600">
+<span class="material-symbols-outlined text-3xl">spa</span>
+</div>
+<div class="flex-1">
+<p class="text-slate-900 dark:text-slate-100 font-semibold text-lg">Manage Stress</p>
+<p class="text-slate-500 dark:text-slate-400 text-sm">Find balance in daily life</p>
+</div>
+<div class="size-6 rounded-full border-2 border-slate-300 dark:border-slate-700"></div>
+</div>
+</label>
+<!-- Goal Card 3 -->
+<label class="relative flex items-center p-4 rounded-xl border-2 border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 cursor-pointer transition-all">
+<input class="hidden peer" type="checkbox"/>
+<div class="flex items-center gap-4 w-full">
+<div class="size-12 rounded-lg bg-blue-100 dark:bg-blue-900/30 flex items-center justify-center text-blue-600">
+<span class="material-symbols-outlined text-3xl">bedtime</span>
+</div>
+<div class="flex-1">
+<p class="text-slate-900 dark:text-slate-100 font-semibold text-lg">Improve Sleep</p>
+<p class="text-slate-500 dark:text-slate-400 text-sm">Rest deeper and wake refreshed</p>
+</div>
+<div class="size-6 rounded-full border-2 border-slate-300 dark:border-slate-700"></div>
+</div>
+</label>
+<!-- Goal Card 4 -->
+<label class="relative flex items-center p-4 rounded-xl border-2 border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 cursor-pointer transition-all">
+<input class="hidden peer" type="checkbox"/>
+<div class="flex items-center gap-4 w-full">
+<div class="size-12 rounded-lg bg-orange-100 dark:bg-orange-900/30 flex items-center justify-center text-orange-600">
+<span class="material-symbols-outlined text-3xl">center_focus_strong</span>
+</div>
+<div class="flex-1">
+<p class="text-slate-900 dark:text-slate-100 font-semibold text-lg">Better Focus</p>
+<p class="text-slate-500 dark:text-slate-400 text-sm">Enhance clarity and productivity</p>
+</div>
+<div class="size-6 rounded-full border-2 border-slate-300 dark:border-slate-700"></div>
+</div>
+</label>
+</div>
+<!-- Bottom Action Bar -->
+<div class="p-6 bg-background-light dark:bg-background-dark border-t border-slate-200 dark:border-slate-800">
+<button class="w-full bg-primary hover:bg-primary/90 text-white font-bold py-4 rounded-xl shadow-lg shadow-primary/20 transition-all active:scale-[0.98]">
+                Continue
+            </button>
+<p class="text-center text-slate-400 dark:text-slate-500 text-sm mt-4">You can always change these later</p>
+</div>
+</div>
+</body></html>

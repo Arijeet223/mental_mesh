@@ -1,0 +1,719 @@
+================================================================================
+  MENTALMESH — AI EMOTIONAL SUPPORT NETWORK
+  Product Requirements Document (PRD) v2.0 — Hackathon Edition
+  "Your emotions, mapped. Your support, mobilized."
+================================================================================
+
+  AI-Powered Emotional Intelligence Platform
+  Combining proactive AI, human connection, and emotional graph intelligence
+
+  Target Users : 50M+
+  Core AI Agents: 7
+  MVP Build Time: 48 hours
+  Hackathon Tier: S+
+
+  Document Type : Product Requirements Document (PRD) v2.0
+  Project       : MentalMesh — AI Emotional Support Network
+  Version       : 2.0 — Hackathon Edition (Enhanced)
+  Status        : Ready to Build
+  Date          : 2025
+
+================================================================================
+  PART I — HACKATHON JUDGE EVALUATION
+================================================================================
+
+This section provides an honest assessment of the original concept,
+identifying what makes it stand out and exactly what needed to be fixed
+before it could win.
+
+------------------------------------------------------------------------
+1.1  WHAT'S ALREADY BRILLIANT
+------------------------------------------------------------------------
+
+  [+] Core insight is powerful: mental health is both emotional AND social —
+      the app addresses both sides.
+
+  [+] Mental Mesh graph visualization is genuinely unique and visually
+      demo-able — judges love interactive demos.
+
+  [+] Multi-agent AI architecture shows technical sophistication beyond a
+      simple chatbot wrapper.
+
+  [+] Demo scenario flows naturally: journal → detect → suggest → connect.
+      Clean narrative arc.
+
+  [+] Therapist dashboard shows product thinking beyond the consumer layer.
+
+------------------------------------------------------------------------
+1.2  CRITICAL GAPS THAT WOULD COST YOU THE WIN
+------------------------------------------------------------------------
+
+  [-] No differentiation story: Woebot, Wysa, Calm, and Headspace all
+      exist. Why MentalMesh?
+
+  [-] No crisis protocol: Any mental health app without a clinical crisis
+      pathway is a liability — judges will ask about this.
+
+  [-] Ollama (local LLM) in a hackathon is a massive risk — slow, unstable,
+      no fallback. Switched to Claude API.
+
+  [-] Neo4j for a 48-hour build is over-engineering — replaced with a
+      lightweight in-memory graph for the MVP.
+
+  [-] No engagement hook: Users who feel fine won't open the app. Missing
+      proactive intelligence.
+
+  [-] AI persona is unnamed and cold — clinical tone doesn't match the
+      empathetic brand promise.
+
+  [-] Missing a single 'wow moment' in the first 60 seconds of the demo.
+
+  [-] No onboarding flow defined — first impressions are everything in a
+      mental health app.
+
+  [-] Privacy claims are vague — 'encrypted storage' is not a privacy strategy.
+
+================================================================================
+  PART II — WHAT WAS REDESIGNED & WHY
+================================================================================
+
+------------------------------------------------------------------------
+2.1  THE UNFAIR ADVANTAGE: WHAT MAKES THIS UNBEATABLE
+------------------------------------------------------------------------
+
+Most mental health apps are reactive — they wait for you to feel bad.
+MentalMesh is the first platform that is PROACTIVELY PROTECTIVE: it learns
+your emotional fingerprint and intervenes before a crisis, not during one.
+
+  THE CORE DIFFERENTIATOR
+  -----------------------
+  REACTIVE (every other app):
+    User feels anxious → opens app → logs it → gets generic advice.
+
+  PROACTIVE (MentalMesh):
+    App detects pre-crisis signals from passive data → nudges user →
+    prevents the spiral.
+
+  This is the same leap that health wearables made from 'track your steps'
+  to 'detect your heart attack early'. No competitor has this. It is a
+  defensible technical moat built on the Mental Mesh graph.
+
+------------------------------------------------------------------------
+2.2  KEY DESIGN CHANGES
+------------------------------------------------------------------------
+
+  AI Engine          : Replaced Ollama with Claude API (claude-sonnet-4) —
+                       reliable, fast, emotionally nuanced, hackathon-ready.
+
+  AI Persona         : Introduced 'Mira' — warm, non-clinical AI companion
+                       with a defined personality and voice.
+
+  Mesh Score         : New: single wellness score (0–100) like a credit
+                       score for mental resilience — instantly communicates
+                       product value.
+
+  Crisis Protocol    : Full clinical escalation pathway:
+                       AI → Support Circle → Hotline → Emergency Services.
+
+  Database           : Supabase (PostgreSQL + realtime) replaces bare
+                       PostgreSQL setup — 10x faster to build.
+
+  Graph MVP          : D3.js in-browser graph for demo;
+                       Neo4j as a post-hackathon upgrade path.
+
+  Prediction Engine  : New Agent 6: Predictive Spiral Agent — forecasts
+                       high-risk periods 24–72h in advance.
+
+  Onboarding         : 3-screen emotional blueprint setup — defines
+                       triggers, safe people, and baseline mood in 2 minutes.
+
+  Privacy            : On-device journal processing option;
+                       zero-knowledge architecture documented.
+
+================================================================================
+  PART III — PRODUCT VISION
+================================================================================
+
+------------------------------------------------------------------------
+3.1  MISSION STATEMENT
+------------------------------------------------------------------------
+
+  "To be the emotional immune system for a generation that grew up online
+  — mapping what breaks us and mobilizing the people who can fix it,
+  before we even know we need help."
+
+------------------------------------------------------------------------
+3.2  THE PROBLEM WE ARE SOLVING
+------------------------------------------------------------------------
+
+  • 1 in 4 people will experience a mental health crisis this year.
+    Most receive no support.
+
+  • The average delay between symptoms appearing and treatment is 11 years.
+
+  • Existing apps are either clinical and cold, or social and shallow.
+    None build emotional intelligence over time.
+
+  • When people feel overwhelmed, they isolate. Technology makes it worse
+    by replacing human contact.
+
+  • Therapists have zero visibility into what happens between sessions —
+    the most important 167 hours per week.
+
+------------------------------------------------------------------------
+3.3  THE SOLUTION: THREE PILLARS
+------------------------------------------------------------------------
+
+  MAP IT
+  ------
+  Build a living emotional graph (The Mental Mesh) that shows exactly what
+  triggers your anxiety, when cycles repeat, and how your mental health
+  evolves over time.
+
+  PREDICT IT
+  ----------
+  Use the graph to forecast emotional spirals 24–72 hours before they
+  happen, so Mira (AI) and your support circle can intervene proactively.
+
+  MOBILIZE IT
+  -----------
+  With one tap, turn data into action — a breathing exercise, a message to
+  a friend, or a warm handoff to a therapist.
+
+================================================================================
+  PART IV — USERS & PERSONAS
+================================================================================
+
+------------------------------------------------------------------------
+4.1  PRIMARY USERS
+------------------------------------------------------------------------
+
+  Priya, 21  — Engineering student. Uses MentalMesh to understand exam
+               anxiety cycles and prevent all-nighters from derailing her
+               mental health.
+
+  Aryan, 27  — Software engineer at a startup. Experiences performance
+               pressure and imposter syndrome. Uses Mesh Score to track
+               resilience during crunch periods.
+
+  Neha, 19   — College freshman, first time away from family. Uses Support
+               Circle to stay connected and feel less isolated in a new city.
+
+  Anita, 35  — Working mother with anxiety disorder. Her therapist uses
+               MentalMesh's professional dashboard to track between-session
+               progress.
+
+------------------------------------------------------------------------
+4.2  SECONDARY USERS
+------------------------------------------------------------------------
+
+  • Therapists & Psychologists — use the Professional Dashboard to monitor
+    trends and assign exercises.
+
+  • Support Circle Members — trusted friends/family who receive mood signals
+    and check-in prompts.
+
+  • University Counseling Centers — institutional licensing for student
+    mental health programs.
+
+================================================================================
+  PART V — THE MESH SCORE™  (FLAGSHIP FEATURE)
+================================================================================
+
+The Mesh Score is MentalMesh's single most important innovation. It distills
+an entire person's emotional health into one number between 0 and 100 —
+their Emotional Resilience Index. Like a credit score for the mind.
+
+------------------------------------------------------------------------
+5.1  HOW IT WORKS
+------------------------------------------------------------------------
+
+  • Computed daily from 6 weighted signals.
+  • Displayed prominently on the home screen.
+  • Compared to your personal 30-day and 90-day baseline.
+  • Triggers AI interventions when it drops unexpectedly.
+
+  Signal                    Weight    Source
+  ------------------------  --------  ----------------------------
+  Mood Log Consistency       20%      Daily mood entries
+  Journal Sentiment Trend    25%      AI analysis of journal tone
+  Trigger Frequency          20%      Mental Mesh graph density
+  Social Connection Index    15%      Support Circle interactions
+  Coping Engagement          10%      Exercises completed
+  Sleep & Routine Signals    10%      Self-reported patterns
+
+------------------------------------------------------------------------
+5.2  SCORE RANGES & AI RESPONSE
+------------------------------------------------------------------------
+
+  [GREEN]  75–100  Thriving   Celebrate the win. Mira sends a positive
+                              insight. Support circle gets a subtle
+                              'doing great' signal.
+
+  [YELLOW] 50–74   Stable     Normal app experience. Weekly insights
+                              focus on optimization and growth.
+
+  [ORANGE] 25–49   At Risk    Mira proactively checks in. Coping
+                              suggestions appear. Support circle
+                              check-in is recommended.
+
+  [RED]     0–24   Critical   Full crisis protocol activates. Mira
+                              steps into crisis mode. Emergency
+                              contacts alerted. Hotline offered.
+
+================================================================================
+  PART VI — MIRA: THE AI COMPANION
+================================================================================
+
+Mira is MentalMesh's AI persona. Not a chatbot. Not an assistant. A
+companion that grows with you, remembers your patterns, and speaks with
+warmth and precision.
+
+------------------------------------------------------------------------
+6.1  MIRA'S PERSONALITY DESIGN
+------------------------------------------------------------------------
+
+  Warmth       : Empathetic, non-judgmental, patient.
+                 Never clinical, never robotic.
+
+  Intelligence : Cites your own patterns back to you.
+                 "Last time you felt this way, it was also a Sunday before
+                 a big week."
+
+  Boundaries   : Mira never diagnoses. Never prescribes. Always redirects
+                 clinical questions to professionals.
+
+  Memory       : Remembers your triggers, your support people, your preferred
+                 coping strategies — so you don't repeat yourself.
+
+  Voice        : Short sentences. Breathing room. Questions over statements.
+                 Never overwhelming.
+
+------------------------------------------------------------------------
+6.2  SAMPLE MIRA INTERACTIONS
+------------------------------------------------------------------------
+
+  INTERACTION 1 — Journal Entry → Mira Response
+  ------------------------------------------------
+  User:
+    "I can't stop thinking about the presentation tomorrow.
+     My mind won't shut up."
+
+  Mira:
+    "That sounds exhausting — your mind working overtime when you just
+     want rest. I've noticed this happens most often the night before
+     something high-stakes. Would you like to try a 4-minute wind-down,
+     or would it help to write out exactly what's worrying you so we
+     can look at it together?"
+
+  INTERACTION 2 — Proactive Check-In (Prediction Engine Triggered)
+  -----------------------------------------------------------------
+  Mira:
+    "Hey. Your Mesh Score dipped 18 points since yesterday. Your graph
+     shows this pattern usually happens before a stressful week. Nothing
+     alarming — I just wanted to check in before it gets heavier.
+     How are you actually doing right now?"
+
+  INTERACTION 3 — Crisis Protocol Activation
+  -------------------------------------------
+  Mira:
+    "I'm here with you. What you're feeling is real, and you don't have
+     to carry it alone. I'd really like you to reach out to someone right
+     now.
+
+     [Message Arijeet]  [Call iCall: 9152987821]  [Keep talking to me]"
+
+================================================================================
+  PART VII — CORE FEATURES
+================================================================================
+
+------------------------------------------------------------------------
+F-01  AI JOURNAL WITH MIRA
+      Daily emotional check-in powered by Claude API
+------------------------------------------------------------------------
+
+  • Rich text + voice journal entries (speech-to-text via Whisper API).
+  • Mira responds to every entry with empathy + a follow-up question.
+  • Claude extracts: emotion, sentiment score, triggers, cognitive
+    distortions, intensity level.
+  • Entries become nodes in the Mental Mesh graph.
+  • Optional: on-device processing mode — text never leaves the phone.
+
+------------------------------------------------------------------------
+F-02  MOOD TRACKER + MESH SCORE
+      Your daily emotional pulse
+------------------------------------------------------------------------
+
+  • 8-option mood palette:
+    Happy / Calm / Focused / Neutral / Tired / Anxious / Sad / Overwhelmed
+  • Optional "What's going on?" context field.
+  • Mesh Score recalculates in real-time after each log.
+  • Home screen widget shows score + 7-day trend sparkline.
+  • Smart reminders adapt to your natural logging time.
+
+------------------------------------------------------------------------
+F-03  MENTAL MESH VISUALIZATION
+      Your emotional universe, mapped
+------------------------------------------------------------------------
+
+  • Interactive D3.js force graph of nodes (emotions, triggers, events)
+    and edges (relationships between them).
+  • Node size = frequency of occurrence.
+  • Edge thickness = strength of correlation.
+  • Time-slider: watch your mental mesh evolve over weeks and months.
+  • Tap any node to see all related journal entries and mood logs.
+  • Export as a shareable image or PDF for therapy sessions.
+
+------------------------------------------------------------------------
+F-04  PREDICTIVE SPIRAL ENGINE
+      Proactive intervention before the spiral
+------------------------------------------------------------------------
+
+  • Agent 6 analyzes the last 14 days of graph data to detect warning
+    patterns.
+  • Confidence score: "There is a 74% chance of a high-anxiety period
+    in the next 48 hours."
+  • Triggers a pre-emptive Mira check-in before the user even feels bad.
+  • Sends optional heads-up to support circle:
+    "This week might be tough for Priya."
+  • Gets more accurate over time as the graph grows richer.
+
+------------------------------------------------------------------------
+F-05  SUPPORT CIRCLE + MOOD RIPPLE
+      Human connection, intelligently timed
+------------------------------------------------------------------------
+
+  • Users add 3–5 trusted people as their Support Circle.
+  • Mood Ripple: when your score drops significantly, your circle gets a
+    subtle ambient signal — not an alarm, a gentle nudge.
+  • One-tap pre-written messages: "Hey, thinking of you" / "Can we talk?"
+  • Monthly mutual check-in reminders:
+    "It's been 3 weeks — how is Arijeet doing?"
+  • Circle members do NOT need the app — SMS integration for non-users.
+
+------------------------------------------------------------------------
+F-06  COPING ASSISTANT
+      Science-backed relief, instantly accessible
+------------------------------------------------------------------------
+
+  • Mira recommends techniques matched to the user's current state and
+    historical preferences.
+  • Guided breathing (box, 4-7-8, coherent), grounding (5-4-3-2-1),
+    body scan, progressive muscle relaxation.
+  • 2-min / 5-min / 10-min versions of each exercise.
+  • Tracks completion rate and effectiveness score:
+    "Breathing exercise reduced your score spike by 12 points last time."
+  • Users can favorite techniques for quick access.
+
+------------------------------------------------------------------------
+F-07  PROFESSIONAL DASHBOARD
+      Closing the loop between sessions
+------------------------------------------------------------------------
+
+  • Therapists receive a secure invite from the user — they never have
+    access without explicit consent.
+  • Weekly AI-generated session brief: mood trends, top triggers,
+    significant journal events, Mesh Score trajectory.
+  • Assign homework: journaling prompts, coping exercises, reflection
+    questions.
+  • Secure in-app messaging between therapist and patient.
+  • HIPAA-aligned data handling (post-MVP compliance roadmap).
+
+------------------------------------------------------------------------
+F-08  CRISIS PROTOCOL
+      Safety infrastructure that builds trust
+------------------------------------------------------------------------
+
+  • Triggered by: Mesh Score < 20, crisis language in journals,
+    explicit user request.
+  • Mira enters crisis mode: calm, non-escalating tone, focused on
+    immediate support.
+  • Step 1: Offer to message a Support Circle member.
+  • Step 2: Display iCall / Vandrevala Foundation / iHope hotline numbers.
+  • Step 3: Option to share live location with emergency contact.
+  • All crisis events are flagged for therapist review (with user consent).
+  • Post-crisis: gentle follow-up from Mira the next day.
+
+================================================================================
+  PART VIII — AGENTIC AI ARCHITECTURE
+================================================================================
+
+MentalMesh runs 7 specialized AI agents, each with a distinct function.
+This multi-agent architecture is the technical core of the product and the
+strongest demonstration of engineering depth for judges.
+
+  Agent   Name                   Input                    Output
+  ------  ---------------------  -----------------------  -------------------
+  A-01    Emotion Detector       Journal text, voice      Emotion label,
+                                 notes                    sentiment score,
+                                                          intensity (0–10)
+
+  A-02    Trigger Extractor      Journal entries,         Identified triggers,
+                                 mood logs                event tags,
+                                                          cognitive patterns
+
+  A-03    Mesh Builder           Triggers + emotions +    Graph nodes & edges
+                                 timestamps               for visualization
+
+  A-04    Mesh Score Calculator  All behavioral signals   Daily Mesh Score
+                                                          (0–100), delta,
+                                                          trend
+
+  A-05    Coping Strategist      Current state, history,  Ranked coping
+                                 preferences              recommendations
+
+  A-06    Spiral Predictor       14-day graph history     Risk forecast,
+                                                          confidence score,
+                                                          recommended action
+
+  A-07    Insight Generator      Weekly aggregate data    Weekly report,
+                                                          key patterns,
+                                                          progress summary
+
+================================================================================
+  PART IX — TECHNOLOGY STACK
+================================================================================
+
+------------------------------------------------------------------------
+9.1  FULL ARCHITECTURE
+------------------------------------------------------------------------
+
+  Frontend          : Flutter (iOS + Android + Web from single codebase)
+
+  AI / LLM          : Claude API (claude-sonnet-4)
+                      — emotion analysis, Mira responses, insight generation
+
+  Speech-to-Text    : OpenAI Whisper API — voice journal transcription
+
+  Backend API       : FastAPI (Python) — agent orchestration, business logic
+
+  Primary Database  : Supabase (managed PostgreSQL + realtime subscriptions
+                      + auth)
+
+  Vector Database   : Qdrant — semantic search across journal entries
+
+  Graph (MVP)       : NetworkX (Python) + D3.js (frontend)
+                      — Mental Mesh visualization
+
+  Graph (Post-MVP)  : Neo4j — full graph database for complex pattern queries
+
+  Caching           : Redis — session state, real-time Mesh Score
+
+  Notifications     : Firebase Cloud Messaging
+                      — Mira nudges, Support Circle alerts
+
+  Hosting           : Railway (backend) + Supabase (database)
+                      — zero-config hackathon deployment
+
+------------------------------------------------------------------------
+9.2  WHY CLAUDE API INSTEAD OF LOCAL LLM
+------------------------------------------------------------------------
+
+  • Ollama requires 8GB RAM, 10+ seconds per response, no streaming,
+    unstable in demos.
+
+  • Claude API gives: 500ms responses, streaming text, superior emotional
+    reasoning, zero setup.
+
+  • Claude's constitutional AI training means Mira is naturally safer with
+    sensitive mental health content.
+
+  • The API handles the ethics layer — no risk of the model saying something
+    harmful to a vulnerable user.
+
+  • Scales to millions of users in production without infrastructure changes.
+
+================================================================================
+  PART X — HACKATHON MVP BUILD PLAN
+================================================================================
+
+This is what you build in 48 hours. Every hour is accounted for. The goal is
+a working, demo-able product that judges can touch.
+
+------------------------------------------------------------------------
+10.1  MVP FEATURE SET (48-HOUR BUILD)
+------------------------------------------------------------------------
+
+  BUILD IT NOW:
+    • AI Journal + Mira (Claude API)
+    • Mood Tracker + Mesh Score
+    • Mental Mesh Graph (D3.js)
+    • Support Circle message flow
+    • Coping Assistant (3 exercises)
+    • Weekly Insight summary
+    • Onboarding (3 screens)
+
+  POST-HACKATHON:
+    • Predictive Spiral Engine
+    • Professional Dashboard
+    • Voice journaling
+    • Crisis location sharing
+    • Neo4j migration
+    • HIPAA compliance
+
+------------------------------------------------------------------------
+10.2  HOUR-BY-HOUR BUILD SCHEDULE
+------------------------------------------------------------------------
+
+  Hours    Focus                  Deliverable
+  -------  ---------------------  ----------------------------------------
+  0–4h     Setup & Architecture   Flutter project + Supabase init +
+                                  FastAPI scaffold + Claude API test
+
+  4–10h    Core AI Pipeline       Journal entry → Claude API →
+                                  emotion extraction → Supabase storage
+
+  10–16h   Mira UI + Mood         Mira chat screen + mood logging +
+           Tracker                Mesh Score calculation
+
+  16–22h   Mental Mesh Graph      NetworkX graph builder + D3.js
+                                  visualization in Flutter WebView
+
+  22–28h   Support Circle         Contact management + triggered message
+                                  flow + notification
+
+  28–34h   Coping Assistant       3 guided exercises + recommendation
+                                  engine + completion tracking
+
+  34–40h   Onboarding + Polish    3-screen onboarding + UI polish +
+                                  demo data + edge case handling
+
+  40–48h   Demo Prep              Rehearse scenario + record backup
+                                  video + prepare pitch slides
+
+================================================================================
+  PART XI — WINNING DEMO SCENARIO
+================================================================================
+
+This is the sequence you run in front of judges. Engineered to hit emotional,
+rational, and technical notes simultaneously. Every beat is deliberate.
+
+------------------------------------------------------------------------
+11.1  THE 3-MINUTE DEMO SCRIPT
+------------------------------------------------------------------------
+
+  00:00  THE HOOK
+  ---------------
+  Show home screen: Mesh Score at 34 (dropping). Mira says:
+  "Hey — I noticed something. Can we talk?"
+  Judges lean in immediately.
+
+  00:30  THE PROBLEM
+  ------------------
+  Narrate: "Priya hasn't slept. Exams are in 3 days. She hasn't talked to
+  anyone. This is where anxiety spirals begin — in silence."
+
+  01:00  THE JOURNAL
+  ------------------
+  Priya types: "I feel like I'm going to fail and disappoint everyone."
+  Mira responds with empathy + identifies trigger.
+  Show the emotion tag appear in real-time.
+
+  01:30  THE MESH
+  ---------------
+  Transition to Mental Mesh visualization. Show:
+    Exams → Anxiety → Isolation cluster forming.
+  "This is Priya's mental fingerprint. Built over 3 weeks.
+   No other app does this."
+
+  02:00  THE MOBILIZE
+  -------------------
+  Mesh Score hits 28. Mira: "Your score dropped again. Would you like to
+  try breathing, or would it help to hear from someone who cares about you?"
+  Priya taps "Message Sukanksha." One tap. Sent.
+
+  02:30  THE CLOSE
+  ----------------
+  Show weekly report: Mesh Score up 18% since last week.
+  "MentalMesh doesn't just respond to anxiety. It maps it, predicts it,
+   and mobilizes the people who can stop it."
+  Fin.
+
+------------------------------------------------------------------------
+11.2  WHY THIS DEMO WINS
+------------------------------------------------------------------------
+
+  EMOTIONAL    : Judges feel for Priya. The scenario is real and relatable.
+
+  TECHNICAL    : Three distinct AI systems working together on screen —
+                 emotion detection, graph visualization, recommendation
+                 engine.
+
+  SOCIAL IMPACT: The app demonstrably reduces isolation, the root cause of
+                 mental health crises.
+
+  UNIQUE       : No competitor has the Mesh visualization. Judges have never
+                 seen anything like it.
+
+  COMPLETE     : The demo shows a full user journey from crisis to resolution
+                 in 3 minutes.
+
+================================================================================
+  PART XII — PRIVACY & SECURITY ARCHITECTURE
+================================================================================
+
+Mental health data is the most sensitive category of personal information.
+Our privacy architecture is not a legal checkbox — it is a core product
+feature that builds the trust necessary for users to be honest about their
+mental state.
+
+  Encryption at Rest     AES-256 encryption for all user data in Supabase.
+                         Journal entries encrypted before storage.
+
+  Encryption in Transit  TLS 1.3 on all API calls. Certificate pinning in
+                         the Flutter app.
+
+  On-Device Mode         Journal text processed locally using a lightweight
+  (Opt-In)               on-device model. Text never sent to cloud.
+
+  Therapist Access       Zero-access default. Users explicitly authorize
+                         therapists with fine-grained permission scopes.
+
+  Support Circle Data    Circle members only see: "Priya's score dropped" —
+                         never raw journal content.
+
+  Data Deletion          One-tap full data deletion. All graph data, journal
+                         entries, and AI memory wiped within 24 hours.
+
+  No Data Selling        User data is never sold, rented, or shared with
+                         advertisers.
+
+  Anonymous Analytics    Only aggregated, de-identified pattern data used for
+                         model improvement — never individual profiles.
+
+================================================================================
+  PART XIII — WHY MENTALMESH WINS
+================================================================================
+
+  Technical Depth  : ★★★★★
+  Social Impact    : ★★★★★
+  Demo Quality     : ★★★★★
+  Completeness     : ★★★★★
+
+  THE WINNING ARGUMENT
+  --------------------
+
+  UNIQUENESS    : The Mental Mesh graph + Mesh Score has never been built
+                  before. Judges cannot say "this already exists."
+
+  TECHNICAL     : 7 AI agents + graph database + vector search + real-time
+                  scoring = genuine engineering ambition.
+
+  IMPACT        : Mental health is the defining challenge of our generation.
+                  This is not a productivity tool — it matters.
+
+  DESIGN        : Mira feels like a friend, not a form. The emotional
+                  intelligence of the UX matches the AI underneath it.
+
+  COMPLETENESS  : Crisis protocol, privacy architecture, therapist
+                  integration — this is a real product.
+
+  DEMO          : Judges will not just see the app — they will feel something
+                  watching the demo. That is the difference.
+
+================================================================================
+
+  MentalMesh — Build it. Ship it. Win it.
+  "Your emotions, mapped. Your support, mobilized."
+
+================================================================================

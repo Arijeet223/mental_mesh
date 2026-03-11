@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#804ce6",
+                        "background-light": "#f9f8f4", /* Warm light beige theme */
+                        "background-dark": "#171121",
+                        "node-lavender": "#e0d7f7",
+                        "node-teal": "#d1e8e5",
+                        "node-amber": "#f7e8d0",
+                    },
+                    fontFamily: {
+                        "display": ["Plus Jakarta Sans"]
+                    },
+                    borderRadius: {"DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        .mesh-gradient {
+            background: radial-gradient(circle at 50% 50%, rgba(128, 76, 230, 0.03) 0%, transparent 70%);
+        }
+        .node-glow {
+            box-shadow: 0 0 20px rgba(128, 76, 230, 0.1);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100 antialiased overflow-hidden">
+<div class="relative flex h-screen w-full flex-col overflow-hidden">
+<!-- Header -->
+<header class="flex items-center justify-between p-6 z-20">
+<h1 class="text-2xl font-bold tracking-tight text-slate-900 dark:text-slate-100">Your Mental Mesh</h1>
+<button class="flex h-10 w-10 items-center justify-center rounded-full bg-primary/10 text-primary transition-colors hover:bg-primary/20">
+<span class="material-symbols-outlined">info</span>
+</button>
+</header>
+<!-- Main Graph Area (Expansive) -->
+<main class="relative flex-1 mesh-gradient overflow-hidden">
+<!-- Subtle Connections (SVG Background) -->
+<svg class="absolute inset-0 w-full h-full pointer-events-none opacity-20" xmlns="http://www.w3.org/2000/svg">
+<path class="text-primary/40" d="M150 200 Q 250 150 400 300" fill="transparent" stroke="currentColor" stroke-width="1"></path>
+<path class="text-primary/40" d="M400 300 Q 300 450 120 500" fill="transparent" stroke="currentColor" stroke-width="1"></path>
+<path class="text-primary/40" d="M400 300 Q 550 250 650 400" fill="transparent" stroke="currentColor" stroke-width="1"></path>
+<path class="text-primary/40" d="M120 500 Q 200 600 350 550" fill="transparent" stroke="currentColor" stroke-width="1"></path>
+<path class="text-primary/40" d="M650 400 Q 500 500 350 550" fill="transparent" stroke="currentColor" stroke-width="1"></path>
+</svg>
+<!-- Floating Nodes -->
+<!-- Work Node (Lavender) -->
+<div class="absolute top-[15%] left-[20%] flex flex-col items-center gap-2">
+<div class="h-24 w-24 rounded-full bg-node-lavender border-2 border-white/50 flex items-center justify-center node-glow cursor-pointer hover:scale-105 transition-transform duration-500">
+<span class="text-primary font-bold">Work</span>
+</div>
+</div>
+<!-- Anxiety Node (Amber) -->
+<div class="absolute top-[35%] left-[45%] flex flex-col items-center gap-2">
+<div class="h-32 w-32 rounded-full bg-node-amber border-2 border-white/50 flex items-center justify-center node-glow cursor-pointer hover:scale-105 transition-transform duration-500">
+<span class="text-amber-700 font-bold text-lg">Anxiety</span>
+</div>
+</div>
+<!-- Social Node (Teal) -->
+<div class="absolute top-[45%] right-[15%] flex flex-col items-center gap-2">
+<div class="h-28 w-28 rounded-full bg-node-teal border-2 border-white/50 flex items-center justify-center node-glow cursor-pointer hover:scale-105 transition-transform duration-500">
+<span class="text-teal-700 font-bold">Social</span>
+</div>
+</div>
+<!-- Sleep Node (Lavender) -->
+<div class="absolute bottom-[25%] left-[10%] flex flex-col items-center gap-2">
+<div class="h-20 w-20 rounded-full bg-node-lavender border-2 border-white/50 flex items-center justify-center node-glow cursor-pointer hover:scale-105 transition-transform duration-500">
+<span class="text-primary font-bold">Sleep</span>
+</div>
+</div>
+<!-- Morning Walk Node (Teal) -->
+<div class="absolute bottom-[20%] right-[30%] flex flex-col items-center gap-2">
+<div class="h-24 w-24 rounded-full bg-node-teal border-2 border-white/50 flex items-center justify-center node-glow cursor-pointer hover:scale-105 transition-transform duration-500">
+<span class="text-teal-700 font-bold text-center px-2">Morning Walk</span>
+</div>
+</div>
+<!-- Filters (Floating Pill Style) -->
+<div class="absolute bottom-32 left-0 right-0 flex justify-center gap-3 px-6 z-20">
+<button class="flex h-10 items-center justify-center rounded-full bg-white/80 backdrop-blur-md px-5 text-sm font-semibold text-slate-700 shadow-sm border border-slate-200/50 hover:bg-primary hover:text-white transition-colors">
+                    Emotions
+                </button>
+<button class="flex h-10 items-center justify-center rounded-full bg-white/80 backdrop-blur-md px-5 text-sm font-semibold text-slate-700 shadow-sm border border-slate-200/50 hover:bg-primary hover:text-white transition-colors">
+                    Triggers
+                </button>
+<button class="flex h-10 items-center justify-center rounded-full bg-white/80 backdrop-blur-md px-5 text-sm font-semibold text-slate-700 shadow-sm border border-slate-200/50 hover:bg-primary hover:text-white transition-colors">
+                    Events
+                </button>
+</div>
+<!-- Quick Insight Card (Floating at bottom) -->
+<div class="absolute bottom-4 left-4 right-4 z-30">
+<div class="flex items-start gap-4 rounded-xl bg-white/90 backdrop-blur-lg p-5 shadow-xl border border-primary/10">
+<div class="flex-1">
+<div class="flex items-center gap-2 mb-1">
+<span class="material-symbols-outlined text-primary text-sm">auto_awesome</span>
+<p class="text-slate-900 text-sm font-bold leading-tight">Quick Insight</p>
+</div>
+<p class="text-slate-600 text-xs font-normal leading-relaxed">
+                            Your <span class="font-semibold text-primary">"Work"</span> trigger is often followed by <span class="font-semibold text-amber-600">"Anxious"</span> nodes. Try a 5-min breathing break when work nodes cluster.
+                        </p>
+</div>
+<div class="h-16 w-16 shrink-0 bg-primary/10 rounded-lg flex items-center justify-center overflow-hidden">
+<div class="w-full h-full bg-gradient-to-br from-primary/30 to-primary/5 rounded-lg flex items-center justify-center" data-alt="Abstract calming purple gradient pattern">
+<span class="material-symbols-outlined text-primary/40 text-3xl">psychology</span>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- Bottom Navigation Bar -->
+<nav class="border-t border-slate-200 bg-white/80 backdrop-blur-md px-4 pb-6 pt-3 z-40">
+<div class="mx-auto flex max-w-md justify-between">
+<a class="flex flex-1 flex-col items-center gap-1 text-slate-400" href="#">
+<span class="material-symbols-outlined">home</span>
+<p class="text-[10px] font-medium uppercase tracking-wider">Home</p>
+</a>
+<a class="flex flex-1 flex-col items-center gap-1 text-slate-400" href="#">
+<span class="material-symbols-outlined">book</span>
+<p class="text-[10px] font-medium uppercase tracking-wider">Journal</p>
+</a>
+<a class="flex flex-1 flex-col items-center gap-1 text-primary" href="#">
+<span class="material-symbols-outlined !fill-1">bubble_chart</span>
+<p class="text-[10px] font-bold uppercase tracking-wider">Mesh</p>
+</a>
+<a class="flex flex-1 flex-col items-center gap-1 text-slate-400" href="#">
+<span class="material-symbols-outlined">lightbulb</span>
+<p class="text-[10px] font-medium uppercase tracking-wider">Insights</p>
+</a>
+<a class="flex flex-1 flex-col items-center gap-1 text-slate-400" href="#">
+<span class="material-symbols-outlined">person</span>
+<p class="text-[10px] font-medium uppercase tracking-wider">Profile</p>
+</a>
+</div>
+</nav>
+</div>
+</body></html>

@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>MentalMesh - Coping Assistant</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#6e30e8",
+                        "background-light": "#f6f6f8",
+                        "background-dark": "#161121",
+                    },
+                    fontFamily: {
+                        "display": ["Plus Jakarta Sans", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.5rem", "lg": "1rem", "xl": "1.5rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        body { font-family: 'Plus Jakarta Sans', sans-serif; }
+        .breathing-circle {
+            box-shadow: 0 0 40px rgba(110, 48, 232, 0.2);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 min-h-screen">
+<div class="max-w-md mx-auto min-h-screen flex flex-col relative pb-24">
+<!-- Header -->
+<header class="flex items-center bg-background-light dark:bg-background-dark p-4 sticky top-0 z-10">
+<div class="text-slate-900 dark:text-slate-100 flex size-10 items-center justify-center rounded-full hover:bg-primary/10 cursor-pointer">
+<span class="material-symbols-outlined">arrow_back</span>
+</div>
+<h1 class="text-lg font-bold flex-1 text-center">Coping Assistant</h1>
+<div class="flex w-10 items-center justify-end">
+<button class="flex size-10 items-center justify-center rounded-full hover:bg-primary/10 text-slate-900 dark:text-slate-100">
+<span class="material-symbols-outlined">info</span>
+</button>
+</div>
+</header>
+<!-- Active Breathing Section (Visualizer) -->
+<section class="px-4 py-8 flex flex-col items-center justify-center bg-primary/5 dark:bg-primary/10 mx-4 mt-2 rounded-xl border border-primary/10">
+<div class="relative flex items-center justify-center h-48 w-48 mb-6">
+<!-- Large, soft breathing circle representation -->
+<div class="absolute inset-0 bg-primary/20 rounded-full scale-125 opacity-50"></div>
+<div class="absolute inset-4 bg-primary/40 rounded-full scale-110 opacity-70"></div>
+<div class="h-32 w-32 bg-primary rounded-full flex items-center justify-center breathing-circle">
+<span class="text-white text-lg font-bold">Inhale</span>
+</div>
+</div>
+<div class="text-center">
+<h2 class="text-xl font-bold mb-1">Box Breathing</h2>
+<p class="text-slate-600 dark:text-slate-400 text-sm mb-4">Hold for 4 seconds...</p>
+<div class="flex gap-2 justify-center">
+<span class="h-1.5 w-8 rounded-full bg-primary"></span>
+<span class="h-1.5 w-8 rounded-full bg-primary/20"></span>
+<span class="h-1.5 w-8 rounded-full bg-primary/20"></span>
+<span class="h-1.5 w-8 rounded-full bg-primary/20"></span>
+</div>
+</div>
+</section>
+<!-- Exercises List -->
+<div class="p-4 space-y-4">
+<h3 class="text-lg font-bold pt-4">Explore Techniques</h3>
+<!-- Card 1 -->
+<div class="flex flex-col @container">
+<div class="flex flex-col items-stretch justify-start rounded-xl shadow-sm border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900/50 overflow-hidden">
+<div class="w-full bg-primary/10 h-32 flex items-center justify-center relative overflow-hidden" data-alt="Abstract soft purple gradient background">
+<span class="material-symbols-outlined text-primary text-5xl opacity-80">air</span>
+<div class="absolute top-3 right-3 bg-white/80 dark:bg-black/40 backdrop-blur px-3 py-1 rounded-full">
+<span class="text-xs font-bold text-primary italic">Active Now</span>
+</div>
+</div>
+<div class="flex w-full grow flex-col items-stretch justify-center gap-1 p-5">
+<p class="text-slate-900 dark:text-slate-100 text-lg font-bold leading-tight">Box Breathing (4 min)</p>
+<div class="flex items-center gap-3 justify-between mt-1">
+<p class="text-slate-600 dark:text-slate-400 text-sm">Calm your nervous system with rhythmic breathing.</p>
+<button class="flex min-w-[84px] cursor-pointer items-center justify-center rounded-lg h-9 px-4 bg-primary text-white text-sm font-semibold shadow-md shadow-primary/20">
+<span>Reset</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Card 2 -->
+<div class="flex flex-col @container">
+<div class="flex flex-col items-stretch justify-start rounded-xl shadow-sm border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900/50 overflow-hidden">
+<div class="w-full bg-emerald-100 dark:bg-emerald-900/20 h-32 flex items-center justify-center" data-alt="Soft green nature pattern">
+<span class="material-symbols-outlined text-emerald-600 dark:text-emerald-400 text-5xl opacity-80">filter_5</span>
+</div>
+<div class="flex w-full grow flex-col items-stretch justify-center gap-1 p-5">
+<p class="text-slate-900 dark:text-slate-100 text-lg font-bold leading-tight">Grounding 5-4-3-2-1</p>
+<div class="flex items-center gap-3 justify-between mt-1">
+<p class="text-slate-600 dark:text-slate-400 text-sm">Reconnect with the present moment using your senses.</p>
+<button class="flex min-w-[84px] cursor-pointer items-center justify-center rounded-lg h-9 px-4 bg-primary text-white text-sm font-semibold shadow-md shadow-primary/20">
+<span>Start</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Card 3 -->
+<div class="flex flex-col @container">
+<div class="flex flex-col items-stretch justify-start rounded-xl shadow-sm border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900/50 overflow-hidden">
+<div class="w-full bg-blue-100 dark:bg-blue-900/20 h-32 flex items-center justify-center" data-alt="Blue watercolor calm pattern">
+<span class="material-symbols-outlined text-blue-600 dark:text-blue-400 text-5xl opacity-80">accessibility_new</span>
+</div>
+<div class="flex w-full grow flex-col items-stretch justify-center gap-1 p-5">
+<p class="text-slate-900 dark:text-slate-100 text-lg font-bold leading-tight">Full Body Scan</p>
+<div class="flex items-center gap-3 justify-between mt-1">
+<p class="text-slate-600 dark:text-slate-400 text-sm">Release tension by focusing on each part of your body.</p>
+<button class="flex min-w-[84px] cursor-pointer items-center justify-center rounded-lg h-9 px-4 bg-primary text-white text-sm font-semibold shadow-md shadow-primary/20">
+<span>Start</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Card 4 -->
+<div class="flex flex-col @container">
+<div class="flex flex-col items-stretch justify-start rounded-xl shadow-sm border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900/50 overflow-hidden">
+<div class="w-full bg-orange-100 dark:bg-orange-900/20 h-32 flex items-center justify-center" data-alt="Soft orange sunset gradient">
+<span class="material-symbols-outlined text-orange-600 dark:text-orange-400 text-5xl opacity-80">self_improvement</span>
+</div>
+<div class="flex w-full grow flex-col items-stretch justify-center gap-1 p-5">
+<p class="text-slate-900 dark:text-slate-100 text-lg font-bold leading-tight">Progressive Relaxation</p>
+<div class="flex items-center gap-3 justify-between mt-1">
+<p class="text-slate-600 dark:text-slate-400 text-sm">Tense and release muscle groups to achieve deep calm.</p>
+<button class="flex min-w-[84px] cursor-pointer items-center justify-center rounded-lg h-9 px-4 bg-primary text-white text-sm font-semibold shadow-md shadow-primary/20">
+<span>Start</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Bottom Nav Bar -->
+<nav class="fixed bottom-0 left-0 right-0 max-w-md mx-auto border-t border-slate-200 dark:border-slate-800 bg-white dark:bg-background-dark px-4 pb-6 pt-2 flex justify-around">
+<a class="flex flex-col items-center gap-1 text-slate-400 dark:text-slate-500" href="#">
+<span class="material-symbols-outlined">home</span>
+<span class="text-xs font-medium">Home</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-primary" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1">monitor_heart</span>
+<span class="text-xs font-medium">Coping</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-slate-400 dark:text-slate-500" href="#">
+<span class="material-symbols-outlined">menu_book</span>
+<span class="text-xs font-medium">Journal</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-slate-400 dark:text-slate-500" href="#">
+<span class="material-symbols-outlined">person</span>
+<span class="text-xs font-medium">Profile</span>
+</a>
+</nav>
+</div>
+</body></html>

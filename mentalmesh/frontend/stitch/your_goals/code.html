@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#3617cf",
+                        "background-light": "#fbfaf7", /* Soft beige background */
+                        "background-dark": "#141121",
+                        "neutral-soft": "#f3f0e8",
+                    },
+                    fontFamily: {
+                        "display": ["Plus Jakarta Sans", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: "Plus Jakarta Sans", sans-serif;
+            -webkit-tap-highlight-color: transparent;
+        }
+        .checkbox-custom:checked {
+            background-image: url("data:image/svg+xml,%3csvg viewBox='0 0 16 16' fill='white' xmlns='http://www.w3.org/2000/svg'%3e%3cpath d='M12.207 4.793a1 1 0 010 1.414l-5 5a1 1 0 01-1.414 0l-2-2a1 1 0 011.414-1.414L6.5 9.086l4.293-4.293a1 1 0 011.414 0z'/%3e%3c/svg%3e");
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 min-h-screen flex justify-center">
+<!-- Mobile Screen Container -->
+<div class="relative w-full max-w-md bg-background-light dark:bg-background-dark min-h-screen flex flex-col shadow-2xl overflow-hidden">
+<!-- Top App Bar / Header Area -->
+<header class="pt-8 px-6 flex flex-col gap-6">
+<!-- Subtle MentalMesh Icon -->
+<div class="flex items-center justify-start text-primary">
+<div class="size-10 rounded-xl bg-primary/10 flex items-center justify-center">
+<span class="material-symbols-outlined text-2xl font-bold">all_inclusive</span>
+</div>
+<span class="ml-2 font-bold tracking-tight text-sm opacity-60">MentalMesh</span>
+</div>
+<!-- Heading -->
+<div class="space-y-2">
+<h1 class="text-slate-900 dark:text-slate-100 text-3xl font-bold leading-tight tracking-tight">
+                    Choose your emotional goals
+                </h1>
+<p class="text-slate-500 dark:text-slate-400 text-sm leading-relaxed">
+                    Select the areas you'd like to focus on today. We'll personalize your experience.
+                </p>
+</div>
+</header>
+<!-- Goals Selection List -->
+<main class="mt-8 px-6 flex flex-col gap-4 flex-1">
+<!-- Goal Item: Reduce Anxiety -->
+<label class="group relative flex items-center justify-between p-4 bg-white dark:bg-slate-800/50 rounded-2xl border-2 border-transparent hover:border-primary/20 transition-all cursor-pointer shadow-sm">
+<div class="flex items-center gap-4">
+<div class="flex items-center justify-center size-12 rounded-xl bg-blue-100/50 text-blue-600">
+<span class="material-symbols-outlined text-2xl">auto_awesome</span>
+</div>
+<span class="font-semibold text-slate-800 dark:text-slate-200">Reduce Anxiety</span>
+</div>
+<div class="relative flex items-center">
+<input class="checkbox-custom h-6 w-6 rounded-full border-slate-300 dark:border-slate-600 bg-transparent text-primary focus:ring-primary focus:ring-offset-0 border-2 transition-all cursor-pointer peer appearance-none checked:bg-primary checked:border-primary" type="checkbox"/>
+</div>
+</label>
+<!-- Goal Item: Manage Stress -->
+<label class="group relative flex items-center justify-between p-4 bg-white dark:bg-slate-800/50 rounded-2xl border-2 border-transparent hover:border-primary/20 transition-all cursor-pointer shadow-sm">
+<div class="flex items-center gap-4">
+<div class="flex items-center justify-center size-12 rounded-xl bg-orange-100/50 text-orange-600">
+<span class="material-symbols-outlined text-2xl">air</span>
+</div>
+<span class="font-semibold text-slate-800 dark:text-slate-200">Manage Stress</span>
+</div>
+<div class="relative flex items-center">
+<input checked="" class="checkbox-custom h-6 w-6 rounded-full border-slate-300 dark:border-slate-600 bg-transparent text-primary focus:ring-primary focus:ring-offset-0 border-2 transition-all cursor-pointer peer appearance-none checked:bg-primary checked:border-primary" type="checkbox"/>
+</div>
+</label>
+<!-- Goal Item: Improve Sleep -->
+<label class="group relative flex items-center justify-between p-4 bg-white dark:bg-slate-800/50 rounded-2xl border-2 border-transparent hover:border-primary/20 transition-all cursor-pointer shadow-sm">
+<div class="flex items-center gap-4">
+<div class="flex items-center justify-center size-12 rounded-xl bg-indigo-100/50 text-indigo-600">
+<span class="material-symbols-outlined text-2xl">dark_mode</span>
+</div>
+<span class="font-semibold text-slate-800 dark:text-slate-200">Improve Sleep</span>
+</div>
+<div class="relative flex items-center">
+<input class="checkbox-custom h-6 w-6 rounded-full border-slate-300 dark:border-slate-600 bg-transparent text-primary focus:ring-primary focus:ring-offset-0 border-2 transition-all cursor-pointer peer appearance-none checked:bg-primary checked:border-primary" type="checkbox"/>
+</div>
+</label>
+<!-- Goal Item: Better Focus -->
+<label class="group relative flex items-center justify-between p-4 bg-white dark:bg-slate-800/50 rounded-2xl border-2 border-transparent hover:border-primary/20 transition-all cursor-pointer shadow-sm">
+<div class="flex items-center gap-4">
+<div class="flex items-center justify-center size-12 rounded-xl bg-emerald-100/50 text-emerald-600">
+<span class="material-symbols-outlined text-2xl">center_focus_strong</span>
+</div>
+<span class="font-semibold text-slate-800 dark:text-slate-200">Better Focus</span>
+</div>
+<div class="relative flex items-center">
+<input class="checkbox-custom h-6 w-6 rounded-full border-slate-300 dark:border-slate-600 bg-transparent text-primary focus:ring-primary focus:ring-offset-0 border-2 transition-all cursor-pointer peer appearance-none checked:bg-primary checked:border-primary" type="checkbox"/>
+</div>
+</label>
+</main>
+<!-- Bottom Action Bar -->
+<footer class="p-6 pb-10 bg-gradient-to-t from-background-light to-transparent dark:from-background-dark">
+<button class="w-full bg-primary text-white font-bold py-5 rounded-2xl shadow-lg shadow-primary/20 active:scale-[0.98] transition-transform">
+                Continue
+            </button>
+<p class="text-center text-slate-400 text-xs mt-4 font-medium uppercase tracking-widest">
+                Step 2 of 4
+            </p>
+</footer>
+<!-- Decorative Element -->
+<div class="absolute -bottom-20 -right-20 w-64 h-64 bg-primary/5 rounded-full blur-3xl pointer-events-none"></div>
+<div class="absolute -top-20 -left-20 w-64 h-64 bg-orange-200/20 rounded-full blur-3xl pointer-events-none"></div>
+</div>
+</body></html>

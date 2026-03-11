@@ -1,0 +1,8 @@
+
+--- Testing Project ID: 69afa4b1002be807660c ---
+Databases.list() failed: Project is not accessible in this region. Please make sure you are using the correct endpoint
+Users.list() failed: Project is not accessible in this region. Please make sure you are using the correct endpoint
+
+--- Testing Project ID: nyc-69afa4b1002be807660c ---
+Databases.list() failed: Project with the requested ID could not be found. Please check the value of the X-Appwrite-Project header to ensure the correct project ID is being used.
+Users.list() failed: Project with the requested ID could not be found. Please check the value of the X-Appwrite-Project header to ensure the correct project ID is being used.

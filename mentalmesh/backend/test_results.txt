@@ -1,0 +1,15 @@
+--- Testing AppwriteService Implementation ---
+
+1. Testing User Upsert...
+Upserted user test_user_123
+Retrieved user: Test User with support circle ['friend_1', 'therapist']
+
+2. Testing Journal Insertion...
+Inserted journal successfully. ID: 69b104fb000d0292c9da
+
+3. Testing Journal Retrieval...
+Retrieved 1 journals for user test_user_123.
+ - [2026-03-11T06:00:27.341171+00:00] ID: 69b104fb000d0292c9da | Emotion: curiosity
+   Text: This is a random test input from the user to verify database storage.
+
+Appwrite database test complete!
